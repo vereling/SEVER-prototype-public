@@ -1,0 +1,171 @@
+{
+  "results": [
+    {
+      "mode": "title",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
+      "variants": {
+        "reference": {
+          "cpuMedian": 3.3999999910593033,
+          "cpuP95": 7,
+          "completedMedian": 3.4000000059604645,
+          "completedP95": 7,
+          "gpuMedian": 2.09312,
+          "gpuP95": 12.837152,
+          "samples": 160,
+          "calls": 381
+        },
+        "lighting": {
+          "cpuMedian": 3.4000000059604645,
+          "cpuP95": 7,
+          "completedMedian": 3.4000000059604645,
+          "completedP95": 7,
+          "gpuMedian": 1.822848,
+          "gpuP95": 12.107712,
+          "samples": 160,
+          "calls": 381
+        },
+        "focus": {
+          "cpuMedian": 3.3999999910593033,
+          "cpuP95": 6.100000008940697,
+          "completedMedian": 3.3999999910593033,
+          "completedP95": 6.100000008940697,
+          "gpuMedian": 1.931104,
+          "gpuP95": 13.126976,
+          "samples": 160,
+          "calls": 381
+        },
+        "optimized": {
+          "cpuMedian": 3.2999999970197678,
+          "cpuP95": 6.5,
+          "completedMedian": 3.2999999970197678,
+          "completedP95": 6.5,
+          "gpuMedian": 1.439328,
+          "gpuP95": 12.822176,
+          "samples": 160,
+          "calls": 381
+        }
+      },
+      "difference": {
+        "meanRGB8": 0.000010986328125,
+        "percentAbove8": 0.0000244140625,
+        "max": 9
+      },
+      "buffer": [
+        2560,
+        1600
+      ]
+    },
+    {
+      "mode": "crowd",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
+      "variants": {
+        "reference": {
+          "cpuMedian": 3.2999999970197678,
+          "cpuP95": 7.899999991059303,
+          "completedMedian": 3.2999999970197678,
+          "completedP95": 7.899999991059303,
+          "gpuMedian": 1.817408,
+          "gpuP95": 12.899648,
+          "samples": 160,
+          "calls": 325
+        },
+        "lighting": {
+          "cpuMedian": 3.2000000029802322,
+          "cpuP95": 7.700000002980232,
+          "completedMedian": 3.2000000029802322,
+          "completedP95": 7.700000002980232,
+          "gpuMedian": 0.989312,
+          "gpuP95": 11.818464,
+          "samples": 160,
+          "calls": 325
+        },
+        "focus": {
+          "cpuMedian": 3.2000000029802322,
+          "cpuP95": 7.100000008940697,
+          "completedMedian": 3.2000000029802322,
+          "completedP95": 7.100000008940697,
+          "gpuMedian": 1.576448,
+          "gpuP95": 13.146592,
+          "samples": 160,
+          "calls": 325
+        },
+        "optimized": {
+          "cpuMedian": 3.0999999940395355,
+          "cpuP95": 7,
+          "completedMedian": 3.0999999940395355,
+          "completedP95": 7,
+          "gpuMedian": 0.983392,
+          "gpuP95": 11.66864,
+          "samples": 160,
+          "calls": 325
+        }
+      },
+      "difference": {
+        "meanRGB8": 0.000008463541666666666,
+        "percentAbove8": 0,
+        "max": 1
+      },
+      "buffer": [
+        2560,
+        1600
+      ]
+    },
+    {
+      "mode": "boss",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
+      "variants": {
+        "reference": {
+          "cpuMedian": 2.0999999940395355,
+          "cpuP95": 3.9000000059604645,
+          "completedMedian": 2.0999999940395355,
+          "completedP95": 3.9000000059604645,
+          "gpuMedian": 0.870176,
+          "gpuP95": 11.348,
+          "samples": 160,
+          "calls": 400
+        },
+        "lighting": {
+          "cpuMedian": 2.2000000029802322,
+          "cpuP95": 4.299999997019768,
+          "completedMedian": 2.2000000029802322,
+          "completedP95": 4.299999997019768,
+          "gpuMedian": 0.681696,
+          "gpuP95": 9.61744,
+          "samples": 160,
+          "calls": 400
+        },
+        "focus": {
+          "cpuMedian": 2,
+          "cpuP95": 4.200000002980232,
+          "completedMedian": 2,
+          "completedP95": 4.200000002980232,
+          "gpuMedian": 0.876896,
+          "gpuP95": 10.880352,
+          "samples": 160,
+          "calls": 400
+        },
+        "optimized": {
+          "cpuMedian": 2.2000000029802322,
+          "cpuP95": 4.9000000059604645,
+          "completedMedian": 2.2000000029802322,
+          "completedP95": 5,
+          "gpuMedian": 0.675936,
+          "gpuP95": 11.537376,
+          "samples": 160,
+          "calls": 400
+        }
+      },
+      "difference": {
+        "meanRGB8": 0.000082763671875,
+        "percentAbove8": 0,
+        "max": 1
+      },
+      "buffer": [
+        2560,
+        1600
+      ]
+    }
+  ],
+  "errors": [],
+  "externalWarnings": []
+}

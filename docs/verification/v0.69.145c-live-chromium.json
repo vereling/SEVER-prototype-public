@@ -1,0 +1,215 @@
+{
+  "kind": "chromium",
+  "steps": [
+    {
+      "requested": "rest",
+      "phase": "rest",
+      "crashed": false,
+      "headMoved": 32.42977769726725,
+      "armPoses": 1,
+      "calls": 367,
+      "programs": 79,
+      "lights": 24
+    },
+    {
+      "requested": "singleWindup",
+      "phase": "exposed",
+      "crashed": false,
+      "headMoved": 6.058988315519289,
+      "armPoses": 11,
+      "calls": 459,
+      "programs": 79,
+      "lights": 24
+    },
+    {
+      "requested": "doubleWindup",
+      "phase": "exposed",
+      "crashed": false,
+      "headMoved": 1.525964012262317,
+      "armPoses": 11,
+      "calls": 506,
+      "programs": 79,
+      "lights": 24
+    },
+    {
+      "requested": "consumeOpen",
+      "phase": "consume",
+      "crashed": false,
+      "headMoved": 14.354376784124566,
+      "armPoses": 8,
+      "calls": 400,
+      "programs": 79,
+      "lights": 24
+    }
+  ],
+  "audio": {
+    "contexts": [
+      {
+        "state": "running",
+        "legacyListener": false
+      }
+    ],
+    "voiceCount": 1,
+    "duration": 18.480979166666668,
+    "stopped": true,
+    "head": [
+      2.4905829579752883,
+      13.137580954489072,
+      5.890782651170465
+    ],
+    "position": [
+      2.4905829429626465,
+      13.137580871582031,
+      5.890782833099365
+    ]
+  },
+  "focus": {
+    "tests": [
+      {
+        "smaa": false,
+        "dof": false,
+        "settings": {
+          "size": 2.5,
+          "softness": 5,
+          "blur": 28
+        },
+        "crashed": false
+      },
+      {
+        "smaa": false,
+        "dof": false,
+        "settings": {
+          "size": 14,
+          "softness": 40,
+          "blur": 4
+        },
+        "crashed": false
+      },
+      {
+        "smaa": false,
+        "dof": true,
+        "settings": {
+          "size": 2.5,
+          "softness": 5,
+          "blur": 28
+        },
+        "crashed": false
+      },
+      {
+        "smaa": false,
+        "dof": true,
+        "settings": {
+          "size": 14,
+          "softness": 40,
+          "blur": 4
+        },
+        "crashed": false
+      },
+      {
+        "smaa": true,
+        "dof": false,
+        "settings": {
+          "size": 2.5,
+          "softness": 5,
+          "blur": 28
+        },
+        "crashed": false
+      },
+      {
+        "smaa": true,
+        "dof": false,
+        "settings": {
+          "size": 14,
+          "softness": 40,
+          "blur": 4
+        },
+        "crashed": false
+      },
+      {
+        "smaa": true,
+        "dof": true,
+        "settings": {
+          "size": 2.5,
+          "softness": 5,
+          "blur": 28
+        },
+        "crashed": false
+      },
+      {
+        "smaa": true,
+        "dof": true,
+        "settings": {
+          "size": 14,
+          "softness": 40,
+          "blur": 4
+        },
+        "crashed": false
+      }
+    ],
+    "resources": {
+      "geometries": 180,
+      "textures": 44
+    },
+    "after": {
+      "geometries": 184,
+      "textures": 44
+    }
+  },
+  "live": [
+    {
+      "mode": "crowd",
+      "samples": 745,
+      "windowCapacity": 1800,
+      "frameMs": {
+        "median": 7.200000002980232,
+        "p95": 13.299999997019768,
+        "p99": 20.600000008940697,
+        "worst": 60.6000000089407
+      },
+      "cpuSubmissionMs": {
+        "median": 6.200000002980232,
+        "p95": 11.700000002980232,
+        "p99": 17.600000008940697
+      },
+      "framesOver20ms": 8,
+      "framesOver33ms": 2,
+      "note": "RAF intervals and CPU submission time, not GPU time. Playing/visible only; most recent 1800 samples. Reset before each controlled comparison.",
+      "screen": "playing",
+      "scale": 1,
+      "crashed": false
+    },
+    {
+      "mode": "consume",
+      "samples": 970,
+      "windowCapacity": 1800,
+      "frameMs": {
+        "median": 6.0999999940395355,
+        "p95": 7.200000002980232,
+        "p99": 11.5,
+        "worst": 35.599999994039536
+      },
+      "cpuSubmissionMs": {
+        "median": 2.7999999970197678,
+        "p95": 5.9000000059604645,
+        "p99": 10.400000005960464
+      },
+      "framesOver20ms": 1,
+      "framesOver33ms": 1,
+      "note": "RAF intervals and CPU submission time, not GPU time. Playing/visible only; most recent 1800 samples. Reset before each controlled comparison.",
+      "screen": "playing",
+      "scale": 1,
+      "crashed": false
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "scroll": 390,
+    "canvas": [
+      390,
+      844
+    ],
+    "crashed": false
+  },
+  "errors": [],
+  "externalWarnings": []
+}

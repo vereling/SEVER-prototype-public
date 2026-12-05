@@ -1,0 +1,173 @@
+{
+  "results": [
+    {
+      "mode": "title",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "variants": {
+        "reference": {
+          "cpuMedian": 6,
+          "cpuP95": 12,
+          "completedMedian": 20,
+          "completedP95": 31,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 376
+        },
+        "lighting": {
+          "cpuMedian": 7,
+          "cpuP95": 13,
+          "completedMedian": 21,
+          "completedP95": 29,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 376
+        },
+        "focus": {
+          "cpuMedian": 7,
+          "cpuP95": 13,
+          "completedMedian": 22,
+          "completedP95": 31,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 376
+        },
+        "optimized": {
+          "cpuMedian": 7,
+          "cpuP95": 13,
+          "completedMedian": 21,
+          "completedP95": 31,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 376
+        }
+      },
+      "difference": {
+        "meanRGB8": 0.000007731119791666667,
+        "percentAbove8": 0,
+        "max": 8
+      },
+      "buffer": [
+        2560,
+        1600
+      ]
+    },
+    {
+      "mode": "crowd",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "variants": {
+        "reference": {
+          "cpuMedian": 6,
+          "cpuP95": 11,
+          "completedMedian": 23,
+          "completedP95": 32,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 299
+        },
+        "lighting": {
+          "cpuMedian": 6,
+          "cpuP95": 10,
+          "completedMedian": 27,
+          "completedP95": 32,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 299
+        },
+        "focus": {
+          "cpuMedian": 6,
+          "cpuP95": 10,
+          "completedMedian": 24,
+          "completedP95": 32,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 299
+        },
+        "optimized": {
+          "cpuMedian": 6,
+          "cpuP95": 11,
+          "completedMedian": 16,
+          "completedP95": 32,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 299
+        }
+      },
+      "difference": {
+        "meanRGB8": 0.000013590494791666667,
+        "percentAbove8": 0.0000244140625,
+        "max": 21
+      },
+      "buffer": [
+        2560,
+        1600
+      ]
+    },
+    {
+      "mode": "boss",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0",
+      "variants": {
+        "reference": {
+          "cpuMedian": 4,
+          "cpuP95": 8,
+          "completedMedian": 17,
+          "completedP95": 32,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 400
+        },
+        "lighting": {
+          "cpuMedian": 5,
+          "cpuP95": 10,
+          "completedMedian": 16,
+          "completedP95": 31,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 400
+        },
+        "focus": {
+          "cpuMedian": 5,
+          "cpuP95": 10,
+          "completedMedian": 17,
+          "completedP95": 31,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 400
+        },
+        "optimized": {
+          "cpuMedian": 5,
+          "cpuP95": 9,
+          "completedMedian": 18,
+          "completedP95": 32,
+          "gpuMedian": null,
+          "gpuP95": null,
+          "samples": 0,
+          "calls": 400
+        }
+      },
+      "difference": {
+        "meanRGB8": 0.0001015625,
+        "percentAbove8": 0,
+        "max": 1
+      },
+      "buffer": [
+        2560,
+        1600
+      ]
+    }
+  ],
+  "errors": [],
+  "externalWarnings": [
+    "[JavaScript Error: \"Cookie “grok_device_id” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://grok.com/grok-app-builder/extensions.js\" line: 0}]"
+  ]
+}
