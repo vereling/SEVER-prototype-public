@@ -1,0 +1,12 @@
+node_modules/
+.project_id
+.github_repo
+.env
+.env.*
+.vercel/
+.grok/preview.log
+.grok/preview.pid
+.grok/og-pending
+screenshots/
+*.local
+.DS_Store

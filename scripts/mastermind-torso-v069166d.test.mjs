@@ -1,0 +1,23 @@
+import assert from "node:assert/strict";
+import {test} from "node:test";
+import * as THREE from "three";
+import {engineMethods,gameModule} from "./game-test-support.mjs";
+const {BOSS_FIGHT}=gameModule("bossEncounter.ts");
+const fixture=(x,y,z,attached=true)=>({id:x+z,alive:true,x,y,z,iframes:0,stun:0,rig:{radius:.45},limbs:{torso:{attached}}});
+test("direct single and double fist marks sever every grounded torso underneath, not nearby misses",()=>{
+ const C=engineMethods(["crushBossSlam"],{BOSS_FIGHT}),g=new C();
+ const torso=[],heads=[];
+ g.severTorso=(u,source,credit)=>{assert.equal(credit,false);assert.equal(source,u);torso.push(u);u.limbs.torso.attached=false;};
+ g.hurtBossBeam=(u,n)=>heads.push([u,n]);
+ const p=fixture(0,0,0),epsilon=fixture(2.8,0,.1),delta=fixture(-5,0,.1),air=fixture(0,3.2,0),side=fixture(0,0,4.2),dodge=fixture(1,0,0);
+ dodge.iframes=.2;
+ const group=[epsilon,delta,air,side,dodge];
+ const struck=new Set();
+ g.crushBossSlam(new THREE.Vector3(0,3,0),p,group,struck);
+ g.crushBossSlam(new THREE.Vector3(-2,3,0),p,group,struck);
+ assert.deepEqual(torso,[p,epsilon,delta]);assert.deepEqual(heads,[]);
+ assert.ok(air.limbs.torso.attached&&side.limbs.torso.attached&&dodge.limbs.torso.attached);
+ const alreadyHead=fixture(0,0,0,false);
+ g.crushBossSlam(new THREE.Vector3(0,3,0),alreadyHead,[],new Set());
+ assert.deepEqual(heads,[[alreadyHead,28]]);
+});

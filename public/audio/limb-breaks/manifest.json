@@ -1,0 +1,72 @@
+{
+  "source": "Owner-supplied shatter1-11,2026-10-25",
+  "processing": "Original MP3 bytes unchanged; playback original pitch; per-voice gain0.7 through existing positional SFX bus.",
+  "files": [
+    {
+      "file": "shatter-1.mp3",
+      "sourceName": "shatter 1.mp3",
+      "sha256": "e0d683c5783bd977f2bc101fd158652736ea2c74f7d41de55b42b23e8935f2d7",
+      "bytes": 25920
+    },
+    {
+      "file": "shatter-2.mp3",
+      "sourceName": "shatter 2.mp3",
+      "sha256": "fc007a9d8a9a5597c79a43509b3003b608c9f48a32d6c0995704ce6e23bc5e79",
+      "bytes": 27840
+    },
+    {
+      "file": "shatter-3.mp3",
+      "sourceName": "shatter 3.mp3",
+      "sha256": "5b4b9e4a8196d5fd2eb0ad06856ac87960f45e4058b10b42f3adf51738fa0da3",
+      "bytes": 47040
+    },
+    {
+      "file": "shatter-4.mp3",
+      "sourceName": "shatter 4.mp3",
+      "sha256": "f0abc582dff66ba2faf260385e80f9498c68b0f1509ddea5cbfa6c8696d0c38d",
+      "bytes": 24000
+    },
+    {
+      "file": "shatter-5.mp3",
+      "sourceName": "shatter 5.mp3",
+      "sha256": "b3e104cfa633f22ee75ae91e3e07aa168d2e32dccb16010fd44e27277a0b7b9e",
+      "bytes": 27840
+    },
+    {
+      "file": "shatter-6.mp3",
+      "sourceName": "shatter 6.mp3",
+      "sha256": "191163c6f3e518a8e8878c41d0bf34330119d69b1eabd9e302e5b151806e0bf1",
+      "bytes": 53760
+    },
+    {
+      "file": "shatter-7.mp3",
+      "sourceName": "shatter 7.mp3",
+      "sha256": "e8cd260bb8ce6c8c3071820cf275ea4e622eab330f3df2844ce4f5dfed519fdf",
+      "bytes": 32640
+    },
+    {
+      "file": "shatter-8.mp3",
+      "sourceName": "shatter 8.mp3",
+      "sha256": "dd4ca35c8e8473a9ca2b4388a1642882a36c9c08cf660297de4497246c2478a0",
+      "bytes": 28800
+    },
+    {
+      "file": "shatter-9.mp3",
+      "sourceName": "shatter 9.mp3",
+      "sha256": "0590940c7bf4420ef203cba1ac6eddbd024f9ba635d08c81cb856f670b927a4f",
+      "bytes": 42240
+    },
+    {
+      "file": "shatter-10.mp3",
+      "sourceName": "shatter 10.mp3",
+      "sha256": "0059f425c9cb5870f4c2991e04f501383d3516968bd439ea0b638865137738eb",
+      "bytes": 28800
+    },
+    {
+      "file": "shatter-11.mp3",
+      "sourceName": "shatter 11.mp3",
+      "sha256": "3474a33edb7bd016408110177a18717175c09b9f00dcfe9f2d06079bd5d8b7e0",
+      "bytes": 33600
+    }
+  ]
+}

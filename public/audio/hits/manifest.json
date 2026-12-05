@@ -1,0 +1,104 @@
+{
+  "provenance": "Owner supplied October 22 2026; exact original PCM WAV bytes, no transcode",
+  "files": [
+    {
+      "path": "public/audio/hits/hammer-1.wav",
+      "sha256": "d6751df4ffebebcb3c0e7bf806551773b500a2a7918dae4d215791f110436223",
+      "bytes": 95008,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.49402083333333335
+    },
+    {
+      "path": "public/audio/hits/hammer-2.wav",
+      "sha256": "816d1ef18858f299e6a89e832e88c69f8ef271302dee58b9eba3532fd69fcf27",
+      "bytes": 90208,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.46902083333333333
+    },
+    {
+      "path": "public/audio/hits/hammer-3.wav",
+      "sha256": "15b1ee103511e51c330fa2c6d848f9bfdca37d692f8b299506ee0cbb3ebd64af",
+      "bytes": 84640,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.44002083333333336
+    },
+    {
+      "path": "public/audio/hits/jabber-1.wav",
+      "sha256": "c140bdb533c8d05b294a6b448606d7e315d99b7f3acc148c5a6c790faddf7896",
+      "bytes": 27440,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.14210416666666667
+    },
+    {
+      "path": "public/audio/hits/jabber-2.wav",
+      "sha256": "6d461261155aa9359b05f37bae9899889a52df960748cda2399f8df5c4f17a88",
+      "bytes": 39908,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.20704166666666668
+    },
+    {
+      "path": "public/audio/hits/jabber-3.wav",
+      "sha256": "792b3fcaad5b23694365c3480025ef34f9dfbb0fd3c69292f6118bc7ee24bb80",
+      "bytes": 36420,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.188875
+    },
+    {
+      "path": "public/audio/hits/jabber-4.wav",
+      "sha256": "a5a739e2098d86f2a5545357c5aaea83701d1a36b3036523cb0991b5f4cf46d7",
+      "bytes": 49052,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.25466666666666665
+    },
+    {
+      "path": "public/audio/hits/jabber-5.wav",
+      "sha256": "bd4cfadcf2c5af8519ec7feceedc0f19ef82f3b73a3b674603487406e03205c6",
+      "bytes": 37096,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.19239583333333332
+    },
+    {
+      "path": "public/audio/hits/jabber-6.wav",
+      "sha256": "876f5081ad8eb99628db6cd70a709a35b2fc282821ac30f91938225f23272734",
+      "bytes": 41456,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.21510416666666668
+    },
+    {
+      "path": "public/audio/hits/jabber-7.wav",
+      "sha256": "a792c5b250b3193cdc3111370e72698925013be27459d4b4ec6e6291985753f6",
+      "bytes": 70524,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.3665
+    },
+    {
+      "path": "public/audio/hits/jabber-8.wav",
+      "sha256": "ddfb5ab8128aac2b9856545b153b07bf9d6066d2b69578fd51a2035de1a6dcb5",
+      "bytes": 49620,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.257625
+    }
+  ]
+}

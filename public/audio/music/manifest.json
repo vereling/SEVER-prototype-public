@@ -1,0 +1,152 @@
+{
+  "variant": "B_short_intro_loop_v170d_rhythmic_seam_repair",
+  "sample_rate": 48000,
+  "channels": 2,
+  "intro_seconds": 17.345395833333335,
+  "loop_seconds": 127.98,
+  "outro_seconds": 16.674604166666665,
+  "loop_start_frame": 0,
+  "loop_end_frame_exclusive": 6143040,
+  "files": [
+    {
+      "file": "normal-intro.ogg",
+      "decoded_frames": 832579,
+      "sha256": "6f62724e5932da84d06e64bf0a4ce2925cae21d5ffba9d3f3b3d93e57ba25ed9",
+      "bytes": 421807,
+      "sample_peak": 0.5604403614997864,
+      "samples_above_full_scale": 0,
+      "lossy_rms_error": 0.00926244631409645
+    },
+    {
+      "file": "normal-loop.ogg",
+      "decoded_frames": 6143040,
+      "sha256": "ca7818c5684cc972744327b8dd19d63ababba5c93cf8b964035dd8633de55dfb",
+      "bytes": 2837851,
+      "sample_peak": 0.5690963864326477,
+      "samples_above_full_scale": 0,
+      "lossy_rms_error": 0.010811137035489082,
+      "peak_dbfs": -4.896
+    }
+  ],
+  "transitions": {
+    "intro->loop": {
+      "sample_jump": [
+        0.07016823440790176,
+        0.050261009484529495
+      ],
+      "jump_per_local_diff_rms": [
+        2.7341904640197754,
+        1.7632601261138916
+      ],
+      "level_delta_100ms_db": 2.171304771242518
+    },
+    "loop->loop": {
+      "sample_jump": [
+        0.0640714094042778,
+        0.05297224596142769
+      ],
+      "jump_per_local_diff_rms": [
+        2.5001039505004883,
+        1.8606488704681396
+      ],
+      "level_delta_100ms_db": 2.22534921952772
+    }
+  },
+  "source_library_file": "libfile_091416643e38819199ad4a38f737d9af",
+  "derivative_package_library_file": "libfile_a15ca03646f48191b5ab6d42d5b2152a",
+  "listened": false,
+  "format": "Ogg Vorbis quality6, stereo48000Hz; original pitch, timeline, and loop length unchanged; 170d tail splice",
+  "playback": "intro once then exact loop frames forever; pause preserves cursor; death/restart resets; no outro",
+  "seam_repair": {
+    "id": "normal",
+    "raw_source_file": "sever vgm mp3.mp3",
+    "raw_source_sha256": "97f0b75b88d9e40765d682beeb14fa9a795b4f2ccda5602fc7af8c1bfe7f7bac",
+    "sample_rate": 48000,
+    "source_intro_frames": 832579,
+    "source_loop_end_frame_exclusive": 6975619,
+    "fade_frames": 40992,
+    "native_preroll_hold_frames": 23424,
+    "source_gain_db": -0.0351,
+    "intro_asset_unchanged": true,
+    "loop_duration_unchanged": true,
+    "loop_previous_sha256": "ffc9a8ae5f50ce646155379a0c236a3796c0913d2660e12a9ab45358f5fc8489",
+    "loop_file": {
+      "file": "normal-loop.ogg",
+      "bytes": 2837851,
+      "sha256": "ca7818c5684cc972744327b8dd19d63ababba5c93cf8b964035dd8633de55dfb",
+      "decoded_frames": 6143040,
+      "peak_dbfs": -4.896
+    },
+    "loop_integrated_lufs_before_and_after": [
+      -14.8,
+      -14.8
+    ],
+    "loop_true_peak_dbtp_before_and_after": [
+      -4.8,
+      -4.9
+    ],
+    "before_vs_after": {
+      "lead_in_onset_corr": [
+        0.7617104915169124,
+        0.9993044355145876
+      ],
+      "lead_in_log_spectral_rms_error": [
+        1.3790833196880532,
+        0.08199234641603562
+      ],
+      "native_transient_offsets_s": [
+        -0.749,
+        -0.504,
+        -0.254,
+        -0.014,
+        0.226,
+        0.476
+      ],
+      "old_wrap_transient_offsets_s": [
+        -0.614,
+        -0.374,
+        -0.014,
+        0.226,
+        0.476
+      ],
+      "new_wrap_transient_offsets_s": [
+        -0.749,
+        -0.504,
+        -0.254,
+        -0.014,
+        0.226,
+        0.476
+      ],
+      "old_wrap_sample_jump": [
+        0.06259213387966156,
+        0.046378590166568756
+      ],
+      "new_wrap_sample_jump": [
+        0.0640714094042778,
+        0.05297224596142769
+      ]
+    },
+    "decoded_intro_to_loop": {
+      "sample_jump": [
+        0.07016823440790176,
+        0.050261009484529495
+      ],
+      "jump_per_local_diff_rms": [
+        2.7341904640197754,
+        1.7632601261138916
+      ],
+      "level_delta_100ms_db": 2.171304771242518
+    },
+    "decoded_loop_to_loop": {
+      "sample_jump": [
+        0.0640714094042778,
+        0.05297224596142769
+      ],
+      "jump_per_local_diff_rms": [
+        2.5001039505004883,
+        1.8606488704681396
+      ],
+      "level_delta_100ms_db": 2.22534921952772
+    }
+  }
+}

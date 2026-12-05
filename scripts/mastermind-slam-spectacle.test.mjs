@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import * as T from "three";
+import {gameModule,gameSource} from "./game-test-support.mjs";
+const {EjectEffects}=gameModule("ejectEffects.ts");
+test("ground hit starts a visible contact-sized wave and expands with the existing GPU effect pool",()=>{
+  const fx=new EjectEffects(new T.Scene(),2);
+  const [first,second]=fx.slots, initial=first.ring;
+  fx.spawnSlam(4,.035,-6,false);
+  assert.deepEqual(first.group.position.toArray(),[4,.035,-6]);
+  assert.equal(first.ring.scale.x,1.2);
+  assert.ok(first.core.scale.x>=1.1);
+  fx.spawnSlam(-4,.035,-6,true);
+  assert.ok(second.core.material.opacity<first.core.material.opacity*.4);
+  fx.tick(.20);
+  assert.ok(first.ring.scale.x>7.4);
+  fx.tick(.34);
+  assert.ok(!first.group.visible && !second.group.visible);
+  fx.spawn(0,0);
+  assert.equal(first.ring,initial);
+  assert.equal(first.slam,false);
+});
+test("furnace wave includes one Alpha while the cap still uses the number alive",()=>{
+  const source=gameSource("engine.ts");
+  assert.match(source,/enemyCap-live\.length/);
+  assert.match(source,/\["epsilon","gamma","delta","alpha","beta"\]/);
+  const encounter=gameSource("bossEncounter.ts");
+  assert.match(encounter,/enemyCap: 5/);
+  assert.match(encounter,/this\.attack % 5 === 0/);
+});
