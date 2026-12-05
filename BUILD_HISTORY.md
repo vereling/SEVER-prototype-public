@@ -2,22 +2,21 @@
 
 Every SEVER build version found in the private working repo: pull request titles, branch names and master commit messages. One line per version. The private git history itself is not published; this file is the record.
 
-Suffix convention: **g** = Grok, **d** = Dot (a ChatGPT agent), **c** = ChatGPT (builds from before Dot existed). One build, one patch number. A few builds exist in more than one place (a PR and a master commit); they are listed once.
+Suffix convention: **g** = Grok, **d** = Dot (a ChatGPT agent), **c** = ChatGPT (builds from before Dot existed). Builds from before the convention have no letter and are Grok. One build, one patch number. A few builds exist in more than one place (a PR and a master commit); they are listed once.
 
 ## Counts by vendor
 
 | Vendor | Suffix | Builds |
 |---|---|---|
-| Grok | g | 83 |
+| **Grok** | g, plus early builds with no suffix | **316** (83 g + 233 early) |
 | Dot (ChatGPT agent) | d | 69 |
 | ChatGPT | c | 29 |
 | Other (a) | a | 1 |
 | Other (b) | b | 1 |
-| No suffix | — | 233 |
 | **Total** | | **416** |
 
 Notes:
-- The no-suffix builds are the earliest ones (0.6.x to 0.70.x, September 2026), from before the letter convention. They are not attributed.
+- The suffix convention came later. The 233 early builds (0.6.x to 0.70.x, September 2026) have no suffix because the project started in Grok before letters were used. All of them are Grok builds.
 - Suffix `a` and `b` each appear once (0.69.21a on a `feat/` branch, 0.69.21b on a `codex/` branch); the vendor is not recorded, so they are left unattributed.
 - Four `d` builds (0.69.141d, 0.69.143d, 0.69.142d, 0.69.200d) live on branches named `codex/`. They are counted by suffix.
 - Newest build overall: **0.69.210d** (scoped only, no code change yet). Newest build with code: **0.69.209d**. Newest Grok build: **0.69.154g**.
@@ -28,241 +27,241 @@ Notes:
 
 | Version | Vendor | Date (ET) | Summary | Source |
 |---|---|---|---|---|
-| 0.6.4 | No suffix | 2026-09-04 | Fix pause/resume and record agent coordination (v0.6.4) | PR #1 |
-| 0.6.23 | No suffix | 2026-09-05 | Merged: cube-roll / husk / v0.6.23 | PR #2 |
-| 0.6.28 | No suffix | 2026-09-05 | Fix GP-001..006 + cube face rest (v0.6.28) | PR #5 |
-| 0.6.41 | No suffix | 2026-09-06 | Head ram + hijack (v0.6.41) | PR #6 |
-| 0.6.42 | No suffix | 2026-09-06 | Brick grounded Mjolnir dumps (v0.6.42) | PR #8 |
-| 0.7.0 | No suffix | 2026-09-06 | Arm laser, mixed Gamma and Q eject (v0.7.0) | PR #9 |
-| 0.7.1 | No suffix | 2026-09-07 | Integrate v0.7.1 gameplay and coordination rules | PR #10 |
-| 0.7.3 | No suffix | 2026-09-09 | Head is you; new chest heals head; Zeta head 96 HP (v0.7.3) | PR #11 |
-| 0.7.4 | No suffix | 2026-09-09 | Ship Beta first pass: sword, shield, frontal block (v0.7.4). | master |
-| 0.7.5 | No suffix | 2026-09-09 | Ship tower-door shield and advancing slash (v0.7.5). | master |
-| 0.7.6 | No suffix | 2026-09-09 | Ship solid upright Beta shield (v0.7.6). | master |
-| 0.7.7 | No suffix | 2026-09-09 | Ship Beta garage and lookbook save (v0.7.7). | master |
-| 0.7.8 | No suffix | 2026-09-09 | Ship garage click-to-part and drop the floor (v0.7.8). | master |
-| 0.7.9 | No suffix | 2026-09-09 | Ship garage RGB move arrows and finer Shape steps (v0.7.9). | master |
-| 0.7.10 | No suffix | 2026-09-09 | Ship Beta lookbook bake into pit meshes (v0.7.10). | master |
-| 0.8.0 | No suffix | 2026-09-09 | Ship Beta plant, fat door, head hole, and guard walk (v0.8.0). | master |
-| 0.8.1 | No suffix | 2026-09-09 | Ship Test spawn-one and invincible toggle (v0.8.1). | master |
-| 0.8.2 | No suffix | 2026-09-09 | Revert v0.9.0 brick; restore v0.8.2 fight as v0.8.3. | master |
-| 0.8.4 | No suffix | 2026-09-10 | Bake Beta lookbook into pit meshes (v0.8.4). | master |
-| 0.8.5 | No suffix | 2026-09-10 | Ship Beta door + jabber, plant while punching (v0.8.5). | master |
-| 0.8.6 | No suffix | 2026-09-10 | Give Beta a real jabber fist, not a Mjolnir (v0.8.6). | master |
-| 0.8.7 | No suffix | 2026-09-10 | Ship Beta wall: walk, brace, shove, turn (v0.8.7). | master |
-| 0.9.0 | No suffix | 2026-09-10 | Ship feel pass: cock, snap, hold, recover (v0.9.0). | master |
-| 0.9.1 | No suffix | 2026-09-10 | Speak character-right: LMB left, RMB right, HUD matches (v0.9.1). | master |
-| 0.9.2 | No suffix | 2026-09-09 | v0.18.0 1080p chamber + 0.9.2 fight (do not merge) | PR #12 |
-| 0.10.0 | No suffix | 2026-09-10 | Motor v0.10.0 (do not merge) | PR #13 |
-| 0.11.0 | No suffix | 2026-09-10 | PS1 look + doubled HP v0.11.0 (do not merge) | PR #14 |
-| 0.12.0 | No suffix | 2026-09-10 | PS2 look v0.12.0 (do not merge) | PR #15 |
-| 0.13.0 | No suffix | 2026-09-10 | AC / fighter v0.13.0 (do not merge) | PR #16 |
-| 0.14.0 | No suffix | 2026-09-10 | Plating v0.14.0 (do not merge) | PR #17 |
-| 0.15.0 | No suffix | 2026-09-10 | Warehouse pit v0.15.0 (do not merge) | PR #18 |
-| 0.15.1 | No suffix | 2026-09-10 | Add small cage lights on warehouse poles (v0.15.1). | master |
-| 0.15.2 | No suffix | 2026-09-10 | Add carbon-chamber glow under the grate (v0.15.2). | master |
-| 0.16.0 | No suffix | 2026-09-10 | Handoff: Codex iterates v0.16.0 carbon chamber. | master |
-| 0.16.1 | No suffix | 2026-09-10 | Carbon chamber v0.16.1 (do not merge) | PR #19 |
-| 0.16.2 | No suffix | 2026-09-10 | Ship chamber pass: underside rake, hanging steam, kill the room (v0.16.2). | master |
-| 0.16.3 | No suffix | 2026-09-10 | Cut spawn HP and the Beta door to 75% (v0.16.3). | master |
-| 0.16.4 | No suffix | 2026-09-10 | Flip the forward dive to a face-down Superman pose (v0.16.4). | master |
-| 0.16.5 | No suffix | 2026-09-11 | Ship dive arms, straight jabs, hammer walk, Gamma gaps (v0.16.5). | master |
-| 0.16.6 | No suffix | 2026-09-11 | Make hammer wind vertical and both jabs straight (v0.16.6). | master |
-| 0.16.7 | No suffix | 2026-09-11 | Render native to the window like v0.9.2 (v0.16.7). | master |
-| 0.16.8 | No suffix | 2026-09-11 | Split the waist: legs follow the move, chest follows the camera (v0.16.8). | master |
-| 0.16.9 | No suffix | 2026-09-11 | Put legs and the waist ring on a real hips joint (v0.16.9). | master |
-| 0.17.0 | No suffix | 2026-09-10 | Character-performance overhaul v0.17.0 (do not merge) | PR #20 |
-| 0.18.0 | No suffix | 2026-09-10 | v0.18.0 1080p chamber + 0.9.2 fight (do not merge) | PR #21 |
-| 0.19.0 | No suffix | 2026-09-11 | Replace the motion stack with 8-way gait, spring punches, and a living camera (v0.19.0). | master |
-| 0.20.0 | No suffix | 2026-09-11 | Kill the waist turret, plant the feet, and connect every pose (v0.20.0). | master |
-| 0.20.1 | No suffix | 2026-09-11 | Stop folding the knees: drop the broken foot solver (v0.20.1). | master |
-| 0.21.0 | No suffix | 2026-09-11 | Smooth enemy steering and add hit/land/start reactions (v0.21.0). | master |
-| 0.22.0 | No suffix | 2026-09-11 | Give each caste its own idle, walk, and reaction tells (v0.22.0). | master |
-| 0.23.0 | No suffix | 2026-09-11 | Add one-leg scramble and seeded procedural tells (v0.23.0). | master |
-| 0.24.0 | No suffix | 2026-09-11 | Make one-leg a hop cycle instead of a limp (v0.24.0). | master |
-| 0.25.0 | No suffix | 2026-09-11 | Athletic overhaul: JKD bounce in every step (v0.25.0). | master |
-| 0.26.0 | No suffix | 2026-09-11 | Replace sliding locomotion with discrete steps (v0.26.0). | master |
-| 0.26.1 | No suffix | 2026-09-11 | Soften discrete steps: cosine push, overlap, ease-out (v0.26.1). | master |
-| 0.26.2 | No suffix | 2026-09-11 | Slow travel and drop the heel on plant (v0.26.2). | master |
-| 0.26.3 | No suffix | 2026-09-11 | Lean into movement and aim jabs at the look (v0.26.3). | master |
-| 0.26.4 | No suffix | 2026-09-11 | Aim jabs through the reticle instead of the shoulder camera (v0.26.4). | master |
-| 0.26.5 | No suffix | 2026-09-11 | Smooth chase camera follow without lagging mouse look (v0.26.5). | master |
-| 0.27.0 | No suffix | 2026-09-11 | Replace posed dive with a physics ragdoll (v0.27.0). | master |
-| 0.27.1 | No suffix | 2026-09-11 | Hybrid dive: Superman pose, ragdoll at apex or on dump (v0.27.1). | master |
-| 0.28.0 | No suffix | 2026-09-11 | Add a rigid-body solver and run dive ragdolls on it (v0.28.0). | master |
-| 0.28.1 | No suffix | 2026-09-11 | Dump is a footballer shoulder lunge that rolls out (v0.28.1). | master |
-| 0.29.0 | No suffix | 2026-09-11 | Lock the rig contract and unswap LMB/RMB (v0.29.0). | master |
-| 0.29.1 | No suffix | 2026-09-11 | Plant soles on the floor and damp walk between steps (v0.29.1). | master |
-| 0.29.2 | No suffix | 2026-09-11 | Handoff v0.29.2 to Codex for an unrestricted lighting pass. | master |
-| 0.30.0 | No suffix | 2026-09-10 | v0.30.0 cold-fill lighting pass (do not merge) | PR #22 |
-| 0.30.1 | No suffix | 2026-09-11 | Note project lead rollback: v0.30.1 stride reverted, playable is v0.30.0. | master |
-| 0.31.0 | No suffix | 2026-09-11 | Put 0.9.2 walk and fights on the 0.30 body and idle (v0.31.0). | master |
-| 0.31.1 | No suffix | 2026-09-11 | Swap LMB and RMB to match the back view (v0.31.1). | master |
-| 0.31.2 | No suffix | 2026-09-11 | Handoff v0.31.2 to Codex. | master |
-| 0.32.0 | No suffix | 2026-09-11 | docs: hand off v0.32.0 rig correction | master |
-| 0.32.1 | No suffix | 2026-09-11 | Mark arm and leg loot with LA RA LL RL instead of rings (v0.32.1). | master |
-| 0.32.2 | No suffix | 2026-09-11 | Lay loot letters flat on the floor like the old ring (v0.32.2). | master |
-| 0.32.3 | No suffix | 2026-09-11 | Tint loot letters with the ring color and drop the outline (v0.32.3). | master |
-| 0.32.4 | No suffix | 2026-09-11 | Lay loot letters on the grate with the same pitch as the ring (v0.32.4). | master |
-| 0.32.5 | No suffix | 2026-09-11 | Make character right always the right arm (v0.32.5). | master |
-| 0.32.6 | No suffix | 2026-09-11 | RMB punches the arm on the right of the back (v0.32.6). | master |
-| 0.33.0 | No suffix | 2026-09-11 | Add Alpha scavengers: black, purple visor, steal better arms (v0.33.0). | master |
-| 0.33.1 | No suffix | 2026-09-12 | Make a lone Alpha fight instead of posing (v0.33.1). | master |
-| 0.34.0 | No suffix | 2026-09-12 | Point handoff HEAD at the verified v0.34.0 SHA. | master |
-| 0.35.0 | No suffix | 2026-09-12 | Add visor-colored skate trails from everyone's feet (v0.35.0). | master |
-| 0.36.0 | No suffix | 2026-09-12 | Restyle Title and Pause as the training-protocol HUD (v0.36.0). | master |
-| 0.36.1 | No suffix | 2026-09-12 | Stroke 45-degree HUD chamfers on every edge (v0.36.1). | master |
-| 0.37.0 | No suffix | 2026-09-12 | Record rollback from v0.37.0 to v0.36.1. | master |
-| 0.38.0 | No suffix | 2026-09-12 | Add big fuzzy skate glow with heel lights (v0.38.0). | master |
-| 0.38.1 | No suffix | 2026-09-12 | Dim and smooth skate trails into a bold laser (v0.38.1). | master |
-| 0.38.2 | No suffix | 2026-09-12 | Tighten skate laser and fade the tail (v0.38.2). | master |
-| 0.38.3 | No suffix | 2026-09-12 | Dim heel glow and taper laser brightness along its length (v0.38.3). | master |
-| 0.39.0 | No suffix | 2026-09-12 | Add live lights for skate, buster impact, and heat (v0.39.0). | master |
-| 0.40.0 | No suffix | 2026-09-12 | docs: hand off v0.40.0 lighting performance | master |
-| 0.41.0 | No suffix | 2026-09-12 | Flash heat lights for one frame on damage (v0.41.0). | master |
-| 0.42.0 | No suffix | 2026-09-12 | Render the pit at 480p and keep the HUD native (v0.42.0). | master |
-| 0.43.0 | No suffix | 2026-09-12 | Keep skate lamps with short falloff and cut frame tax (v0.43.0). | master |
-| 0.43.1 | No suffix | 2026-09-12 | Restore native pit resolution and turn shadows off (v0.43.1). | master |
-| 0.44.0 | No suffix | 2026-09-12 | Tighten skate lamps and make boot plates glow (v0.44.0). | master |
-| 0.45.0 | No suffix | 2026-09-12 | Alpha legs first, visor weapon glints, molten heat (v0.45.0). | master |
-| 0.46.0 | No suffix | 2026-09-12 | docs: hand off v0.46.0 render performance | master |
-| 0.46.1 | No suffix | 2026-09-12 | Disable all real lamps for a lights-off test (v0.46.1). | master |
-| 0.46.2 | No suffix | 2026-09-12 | Restore arena lamps and keep skate/buster dark (v0.46.2). | master |
-| 0.46.3 | No suffix | 2026-09-12 | Turn skate lamps back on (v0.46.3). | master |
-| 0.46.4 | No suffix | 2026-09-12 | Keep one skate lamp per boot and drop the trail lamp (v0.46.4). | master |
-| 0.47.0 | No suffix | 2026-09-12 | Put gold caste letters in front of the chest orbs (v0.47.0). | master |
-| 0.47.1 | No suffix | 2026-09-12 | Beef up chest letters and slam the hammer dump forward (v0.47.1). | master |
-| 0.47.2 | No suffix | 2026-09-12 | Mixed-case chest letters and flat black orbs (v0.47.2). | master |
-| 0.47.3 | No suffix | 2026-09-12 | Make chest letters emissive like visors (v0.47.3). | master |
-| 0.47.4 | No suffix | 2026-09-12 | Add a faint blue rim light (v0.47.4). | master |
-| 0.47.5 | No suffix | 2026-09-12 | Keep the laser above the grate and the blue rim off the floor (v0.47.5). | master |
-| 0.48.0 | No suffix | 2026-09-12 | Make the hammer dump a Shoryuken uppercut (v0.48.0). | master |
-| 0.48.1 | No suffix | 2026-09-12 | Add a 360 corkscrew to the hammer uppercut (v0.48.1). | master |
-| 0.48.2 | No suffix | 2026-09-12 | Halve the uppercut hop and plant idle feet (v0.48.2). | master |
-| 0.48.3 | No suffix | 2026-09-12 | Replace the 360 with a 45-degree right twist (v0.48.3). | master |
-| 0.48.4 | No suffix | 2026-09-12 | Add Lights pause menu in Test and wave (v0.48.4). | master |
-| 0.48.5 | No suffix | 2026-09-12 | Freeze skate lamps in a boot pool so first strafe does not hitch (v0.48.5). | master |
-| 0.48.6 | No suffix | 2026-09-12 | Share a 48-light bank; overheat only the socket balls (v0.48.6). | master |
-| 0.48.7 | No suffix | 2026-09-12 | Swell heat down the limb with 1-3 bank lamps (v0.48.7). | master |
-| 0.48.8 | No suffix | 2026-09-12 | Hammer heat, opposite dump yaws, purple Edge, quench sockets (v0.48.8). | master |
-| 0.48.9 | No suffix | 2026-09-12 | Restore 4s hammer overheat; cherry glow is visual only (v0.48.9). | master |
-| 0.48.10 | No suffix | 2026-09-12 | 80° dump by caste; lava wind glow (v0.48.10). | master |
-| 0.48.11 | No suffix | 2026-09-12 | Restore title after crash; no throw loop (v0.48.11). | master |
-| 0.48.12 | No suffix | 2026-09-12 | Blend visible poses between 60Hz ticks (v0.48.12). | master |
-| 0.48.13 | No suffix | 2026-09-12 | Keep planted height and camera facing in pose blend (v0.48.13). | master |
-| 0.48.14 | No suffix | 2026-09-12 | Restore v0.48.14; drop the v0.48.15 L/R tree. | master |
-| 0.48.15 | No suffix | 2026-09-12 | Restore v0.48.14; drop the v0.48.15 L/R tree. | master |
-| 0.49.0 | No suffix | 2026-09-12 | v0.49.0 native PlayCanvas pit (do not merge) | PR #24 |
-| 0.50.0 | No suffix | 2026-09-12 | Snapshot posing, hairline gizmos, armor-box limbs (v0.50.0). | master |
-| 0.50.1 | No suffix | 2026-09-12 | Make hairline gizmos easy to click (v0.50.1). | master |
-| 0.50.2 | No suffix | 2026-09-12 | Match limb boxes to old cylinder size (v0.50.2). | master |
-| 0.50.3 | No suffix | 2026-09-12 | Spherical fuzzy fireball at laser impact (v0.50.3). | master |
-| 0.50.4 | No suffix | 2026-09-12 | Garage is just the character on black (v0.50.4). | master |
-| 0.50.5 | No suffix | 2026-09-12 | Garage background color picker (v0.50.5). | master |
-| 0.51.0 | No suffix | 2026-09-12 | Garage undo and IK foot/hand handles (v0.51.0). | master |
-| 0.51.1 | No suffix | 2026-09-12 | Keep garage WebGL alive when returning to Title (v0.51.1). | master |
-| 0.52.0 | No suffix | 2026-09-12 | Elbow/knee handles, twist rings, Save-to-pit (v0.52.0). | master |
-| 0.52.1 | No suffix | 2026-09-12 | Rotation rings follow the mouse around the circle (v0.52.1). | master |
-| 0.52.2 | No suffix | 2026-09-12 | Raise ordinary walk speed 25 percent and restore v0.52.2 enemy carriage | master |
-| 0.53.0 | No suffix | 2026-09-12 | Effects menu and stage depth of field (v0.53.0). | master |
-| 0.53.1 | No suffix | 2026-09-12 | Widen stage DoF so the player ring stays sharp (v0.53.1). | master |
-| 0.53.2 | No suffix | 2026-09-12 | Dial stage DoF back further (v0.53.2). | master |
-| 0.53.3 | No suffix | 2026-09-12 | Bloom after DoF so ambient glow survives (v0.53.3). | master |
-| 0.54.0 | No suffix | 2026-09-12 | SMAA after bloom with Effects toggle (v0.54.0). | master |
-| 0.54.1 | No suffix | 2026-09-12 | DoF Amount/Far sliders; SMAA starts off (v0.54.1). | master |
-| 0.54.2 | No suffix | 2026-09-12 | Run SMAA before bloom so it does not dim the pit (v0.54.2). | master |
-| 0.55.0 | No suffix | 2026-09-12 | Garage dump snapshots auto-save and drive the pit dump (v0.55.0). | master |
-| 0.55.1 | No suffix | 2026-09-12 | Hold dump snapshots in the pit and stop caching empty looks (v0.55.1). | master |
-| 0.56.0 | No suffix | 2026-09-13 | Dump leg editor: pit dump in garage, legs-only shots, playback speed (v0.56.0). | master |
-| 0.56.1 | No suffix | 2026-09-13 | Freeze dump frames while posing so the clip cannot wipe legs (v0.56.1). | master |
-| 0.57.0 | No suffix | 2026-09-13 | Garage APEX pose; dump animates around jump height (v0.57.0). | master |
-| 0.57.1 | No suffix | 2026-09-13 | Lift the forward run: higher thighs, more shin tuck (v0.57.1). | master |
-| 0.57.2 | No suffix | 2026-09-12 | v0.57.2 anchor (merge to master) | PR #25 |
-| 0.57.3 | No suffix | 2026-09-13 | APEX uses the player Zeta model (v0.57.3). | master |
-| 0.57.4 | No suffix | 2026-09-13 | Swap chest glyphs for the project lead α β Y δ ε Z sheet (v0.57.4). | master |
-| 0.57.5 | No suffix | 2026-09-13 | Handoff: v0.57.5 labeled glyphs. | master |
-| 0.57.6 | No suffix | 2026-09-13 | Stop sharing chest glyph textures across pit and garage (v0.57.6). | master |
-| 0.58.0 | No suffix | 2026-09-13 | Title boots under two seconds of black, then cuts to FFA already fighting (v0.58.0). | master |
-| 0.58.1 | No suffix | 2026-09-13 | Truck the title camera 10% right so Zeta sits left (v0.58.1). | master |
-| 0.58.2 | No suffix | 2026-09-13 | Title FFA lethal; Zeta hammer juggle; loot/knock/dump fixes (v0.58.2). | master |
-| 0.58.3 | No suffix | 2026-09-13 | Ship native SEVER boot mark and title-brawl 2x damage (v0.58.3). | master |
-| 0.58.4 | No suffix | 2026-09-13 | Ship dump-by-chest, FFA, 75% walk, ink, and title jabbers (v0.58.4). | master |
-| 0.58.5 | No suffix | 2026-09-13 | Restore the 0.58.5 jab and punch poses (v0.67.3). | master |
-| 0.58.6 | No suffix | 2026-09-13 | Ship hybrid look: cel characters, Phong pit (v0.58.6). | master |
-| 0.58.7 | No suffix | 2026-09-13 | Ship soft pit posterize, keep fighter cel (v0.58.7). | master |
-| 0.58.8 | No suffix | 2026-09-13 | Ship pixel pit reflections and divine hammer glow (v0.58.8). | master |
-| 0.58.9 | No suffix | 2026-09-13 | Ship leftover waist hide on chestless and rolling heads (v0.58.9). | master |
-| 0.59.0 | No suffix | 2026-09-13 | Ship pit Phong, Delta plant-wind-dump, and 2s cold hammer wind (v0.59.0). | master |
-| 0.59.1 | No suffix | 2026-09-13 | Ship dump damage x2 after 2s of hammer wind (v0.59.1). | master |
-| 0.60.0 | No suffix | 2026-09-13 | Ship dump x3, skull ram, Alpha kit/wind, headless brains, hijack facing (v0.60.0). | master |
-| 0.61.0 | No suffix | 2026-09-13 | Ship cel-off, headed heat lock, Beta plant, Alpha pats, committed jabber (v0.61.0). | master |
-| 0.61.1 | No suffix | 2026-09-13 | Ship shorter faster steps and forward +10% (v0.61.1). | master |
-| 0.61.2 | No suffix | 2026-09-13 | Ship faster rounder gait with higher swing feet (v0.61.2). | master |
-| 0.61.3 | No suffix | 2026-09-13 | Ship grenade-cook jabber with stretched 2x lunge (v0.61.3). | master |
-| 0.62.0 | No suffix | 2026-09-13 | Ship run×2, Zeta APEX idle, crawl/limp hops (v0.62.0). | master |
-| 0.62.1 | No suffix | 2026-09-13 | Ship Zeta lookbook bake so Apex idle writes into the pit (v0.62.1). | master |
-| 0.62.2 | No suffix | 2026-09-13 | Ship tiny idle breathe and bake Zeta stand (v0.62.2). | master |
-| 0.63.0 | No suffix | 2026-09-13 | Ship grounded walk, whiff recovery, dump feint, and hitstop (v0.63.0). | master |
-| 0.63.1 | No suffix | 2026-09-13 | Ship stand walk +10% and run +20% (v0.63.1). | master |
-| 0.64.0 | No suffix | 2026-09-13 | Ship jab hook combo and split walk/run gaits (v0.64.0). | master |
-| 0.64.1 | No suffix | 2026-09-13 | Ship camera-free hitstop (v0.64.1). | master |
-| 0.65.0 | No suffix | 2026-09-13 | Ship click jab as a single APEX lunge pose (v0.65.0). | master |
-| 0.65.1 | No suffix | 2026-09-13 | Ship Apex torso move and waist rotate handles (v0.65.1). | master |
-| 0.65.2 | No suffix | 2026-09-13 | Ship 75% walk on the current motor (v0.65.2). | master |
-| 0.66.0 | No suffix | 2026-09-13 | v0.66.0 authored locomotion workbench (do not merge) | PR #27 |
-| 0.67.0 | No suffix | 2026-09-13 | Ship Codex anims with 0.58.5 movement and mash jabs (v0.67.0). | master |
-| 0.67.1 | No suffix | 2026-09-13 | Ship one-at-a-time player jab queue (v0.67.1). | master |
-| 0.67.2 | No suffix | 2026-09-13 | Ship faster jabs and a shorter queue gap (v0.67.2). | master |
-| 0.67.3 | No suffix | 2026-09-13 | Restore the 0.58.5 jab and punch poses (v0.67.3). | master |
-| 0.68.0 | No suffix | 2026-09-13 | Ship shoulder-aim jabs and Alpha jabber hunt (v0.68.0). | master |
-| 0.68.1 | No suffix | 2026-09-13 | Ship headless Alpha aggression and player dump-juggle (v0.68.1). | master |
-| 0.68.2 | No suffix | 2026-09-13 | Ship dump-through-iframes and dimmer divine glow (v0.68.2). | master |
-| 0.68.3 | No suffix | 2026-09-13 | Ship title pit-orbit camera (v0.68.3). | master |
-| 0.68.4 | No suffix | 2026-09-13 | Ship a free title orbit with no camera grabs (v0.68.4). | master |
-| 0.68.5 | No suffix | 2026-09-13 | Aim title Zeta busters at enemies, not the camera (v0.68.5). | master |
-| 0.68.6 | No suffix | 2026-09-13 | Roll Beta's brace shield upright (v0.68.6). | master |
-| 0.68.7 | No suffix | 2026-09-13 | Load Beta brace into APEX (v0.68.7). | master |
-| 0.68.8 | No suffix | 2026-09-13 | Pan APEX with right-drag on screen axes (v0.68.8). | master |
-| 0.68.9 | No suffix | 2026-09-13 | Invert APEX right-drag vertical pan (v0.68.9). | master |
-| 0.68.10 | No suffix | 2026-09-13 | Default APEX viewer background to perfect grey (v0.68.10). | master |
-| 0.68.11 | No suffix | 2026-09-13 | Bake the APEX Beta brace door into the pit (v0.68.11). | master |
-| 0.68.12 | No suffix | 2026-09-13 | Center the rest shield on the wrist; keep APEX tilt for brace (v0.68.12). | master |
-| 0.69.0 | No suffix | 2026-09-13 | v0.69.0 continuous attacks, planted footwork and localized motion trails | master |
-| 0.69.1 | No suffix | 2026-09-13 | v0.69.1 restore fighting gait and correct continuous attack motion (do not merge) | PR #28 |
-| 0.69.2 | No suffix | 2026-09-13 | v0.69.2 walking foot timing (do not merge) | PR #29 |
-| 0.69.3 | No suffix | 2026-09-13 | Add a thin loading bar to splash and title curtain (v0.69.3). | master |
-| 0.69.4 | No suffix | 2026-09-13 | Put three furnace stripes on Beta's back (v0.69.4). | master |
-| 0.69.5 | No suffix | 2026-09-13 | v0.69.5 athletic walking and neutral stances (do not merge) | PR #30 |
-| 0.69.6 | No suffix | — | (version seen only in branch name: codex/walk-pace-v0696) | branch |
-| 0.69.7 | No suffix | 2026-09-13 | v0.69.7: faster run-derived walking and historical enemy arms | PR #31 |
-| 0.69.8 | No suffix | 2026-09-13 | Keep one loading bar that never blanks or resets (v0.69.8). | master |
-| 0.69.9 | No suffix | 2026-09-13 | Make intro Zeta a god-gamer that hijacks Betas (v0.69.9). | master |
-| 0.69.10 | No suffix | 2026-09-13 | Save input remaps as the new default (v0.69.10). | master |
-| 0.69.11 | No suffix | 2026-09-13 | Freeze only the attacker and defender on hitstop (v0.69.11). | master |
-| 0.69.12 | No suffix | 2026-09-13 | Give each caste its own headed brain (v0.69.12). | master |
-| 0.69.13 | No suffix | 2026-09-14 | v0.69.13: new UI and saved Beta on the original arena | PR #33 |
-| 0.69.14 | No suffix | 2026-09-14 | Use the project lead SEVER cover for OG and X banner (v0.69.14). | master |
-| 0.69.15 | No suffix | 2026-09-14 | Restore the 0.69.15 chase camera and fold Mastermind's start (v0.69.43g). | master |
-| 0.69.16 | No suffix | 2026-09-14 | Wheel the slap around the shoulder and cock the torso (v0.69.16). | master |
-| 0.69.17 | No suffix | 2026-09-14 | Match the slap to the 5-frame figure (v0.69.17). | master |
-| 0.69.18 | No suffix | 2026-09-14 | v0.69.18: drive Jabber slap through a verified character-space arc | master |
-| 0.69.20 | No suffix | 2026-09-14 | v0.69.20: cinematic full-body Jabber slap and sideways crowd impact | PR #34 |
-| 0.69.21 | No suffix | 2026-09-15 | Keep loot where it fell and lift knockdowns off the floor (v0.69.21). | master |
+| 0.6.4 | Grok (early, no suffix) | 2026-09-04 | Fix pause/resume and record agent coordination (v0.6.4) | PR #1 |
+| 0.6.23 | Grok (early, no suffix) | 2026-09-05 | Merged: cube-roll / husk / v0.6.23 | PR #2 |
+| 0.6.28 | Grok (early, no suffix) | 2026-09-05 | Fix GP-001..006 + cube face rest (v0.6.28) | PR #5 |
+| 0.6.41 | Grok (early, no suffix) | 2026-09-06 | Head ram + hijack (v0.6.41) | PR #6 |
+| 0.6.42 | Grok (early, no suffix) | 2026-09-06 | Brick grounded Mjolnir dumps (v0.6.42) | PR #8 |
+| 0.7.0 | Grok (early, no suffix) | 2026-09-06 | Arm laser, mixed Gamma and Q eject (v0.7.0) | PR #9 |
+| 0.7.1 | Grok (early, no suffix) | 2026-09-07 | Integrate v0.7.1 gameplay and coordination rules | PR #10 |
+| 0.7.3 | Grok (early, no suffix) | 2026-09-09 | Head is you; new chest heals head; Zeta head 96 HP (v0.7.3) | PR #11 |
+| 0.7.4 | Grok (early, no suffix) | 2026-09-09 | Ship Beta first pass: sword, shield, frontal block (v0.7.4). | master |
+| 0.7.5 | Grok (early, no suffix) | 2026-09-09 | Ship tower-door shield and advancing slash (v0.7.5). | master |
+| 0.7.6 | Grok (early, no suffix) | 2026-09-09 | Ship solid upright Beta shield (v0.7.6). | master |
+| 0.7.7 | Grok (early, no suffix) | 2026-09-09 | Ship Beta garage and lookbook save (v0.7.7). | master |
+| 0.7.8 | Grok (early, no suffix) | 2026-09-09 | Ship garage click-to-part and drop the floor (v0.7.8). | master |
+| 0.7.9 | Grok (early, no suffix) | 2026-09-09 | Ship garage RGB move arrows and finer Shape steps (v0.7.9). | master |
+| 0.7.10 | Grok (early, no suffix) | 2026-09-09 | Ship Beta lookbook bake into pit meshes (v0.7.10). | master |
+| 0.8.0 | Grok (early, no suffix) | 2026-09-09 | Ship Beta plant, fat door, head hole, and guard walk (v0.8.0). | master |
+| 0.8.1 | Grok (early, no suffix) | 2026-09-09 | Ship Test spawn-one and invincible toggle (v0.8.1). | master |
+| 0.8.2 | Grok (early, no suffix) | 2026-09-09 | Revert v0.9.0 brick; restore v0.8.2 fight as v0.8.3. | master |
+| 0.8.4 | Grok (early, no suffix) | 2026-09-10 | Bake Beta lookbook into pit meshes (v0.8.4). | master |
+| 0.8.5 | Grok (early, no suffix) | 2026-09-10 | Ship Beta door + jabber, plant while punching (v0.8.5). | master |
+| 0.8.6 | Grok (early, no suffix) | 2026-09-10 | Give Beta a real jabber fist, not a Mjolnir (v0.8.6). | master |
+| 0.8.7 | Grok (early, no suffix) | 2026-09-10 | Ship Beta wall: walk, brace, shove, turn (v0.8.7). | master |
+| 0.9.0 | Grok (early, no suffix) | 2026-09-10 | Ship feel pass: cock, snap, hold, recover (v0.9.0). | master |
+| 0.9.1 | Grok (early, no suffix) | 2026-09-10 | Speak character-right: LMB left, RMB right, HUD matches (v0.9.1). | master |
+| 0.9.2 | Grok (early, no suffix) | 2026-09-09 | v0.18.0 1080p chamber + 0.9.2 fight (do not merge) | PR #12 |
+| 0.10.0 | Grok (early, no suffix) | 2026-09-10 | Motor v0.10.0 (do not merge) | PR #13 |
+| 0.11.0 | Grok (early, no suffix) | 2026-09-10 | PS1 look + doubled HP v0.11.0 (do not merge) | PR #14 |
+| 0.12.0 | Grok (early, no suffix) | 2026-09-10 | PS2 look v0.12.0 (do not merge) | PR #15 |
+| 0.13.0 | Grok (early, no suffix) | 2026-09-10 | AC / fighter v0.13.0 (do not merge) | PR #16 |
+| 0.14.0 | Grok (early, no suffix) | 2026-09-10 | Plating v0.14.0 (do not merge) | PR #17 |
+| 0.15.0 | Grok (early, no suffix) | 2026-09-10 | Warehouse pit v0.15.0 (do not merge) | PR #18 |
+| 0.15.1 | Grok (early, no suffix) | 2026-09-10 | Add small cage lights on warehouse poles (v0.15.1). | master |
+| 0.15.2 | Grok (early, no suffix) | 2026-09-10 | Add carbon-chamber glow under the grate (v0.15.2). | master |
+| 0.16.0 | Grok (early, no suffix) | 2026-09-10 | Handoff: Codex iterates v0.16.0 carbon chamber. | master |
+| 0.16.1 | Grok (early, no suffix) | 2026-09-10 | Carbon chamber v0.16.1 (do not merge) | PR #19 |
+| 0.16.2 | Grok (early, no suffix) | 2026-09-10 | Ship chamber pass: underside rake, hanging steam, kill the room (v0.16.2). | master |
+| 0.16.3 | Grok (early, no suffix) | 2026-09-10 | Cut spawn HP and the Beta door to 75% (v0.16.3). | master |
+| 0.16.4 | Grok (early, no suffix) | 2026-09-10 | Flip the forward dive to a face-down Superman pose (v0.16.4). | master |
+| 0.16.5 | Grok (early, no suffix) | 2026-09-11 | Ship dive arms, straight jabs, hammer walk, Gamma gaps (v0.16.5). | master |
+| 0.16.6 | Grok (early, no suffix) | 2026-09-11 | Make hammer wind vertical and both jabs straight (v0.16.6). | master |
+| 0.16.7 | Grok (early, no suffix) | 2026-09-11 | Render native to the window like v0.9.2 (v0.16.7). | master |
+| 0.16.8 | Grok (early, no suffix) | 2026-09-11 | Split the waist: legs follow the move, chest follows the camera (v0.16.8). | master |
+| 0.16.9 | Grok (early, no suffix) | 2026-09-11 | Put legs and the waist ring on a real hips joint (v0.16.9). | master |
+| 0.17.0 | Grok (early, no suffix) | 2026-09-10 | Character-performance overhaul v0.17.0 (do not merge) | PR #20 |
+| 0.18.0 | Grok (early, no suffix) | 2026-09-10 | v0.18.0 1080p chamber + 0.9.2 fight (do not merge) | PR #21 |
+| 0.19.0 | Grok (early, no suffix) | 2026-09-11 | Replace the motion stack with 8-way gait, spring punches, and a living camera (v0.19.0). | master |
+| 0.20.0 | Grok (early, no suffix) | 2026-09-11 | Kill the waist turret, plant the feet, and connect every pose (v0.20.0). | master |
+| 0.20.1 | Grok (early, no suffix) | 2026-09-11 | Stop folding the knees: drop the broken foot solver (v0.20.1). | master |
+| 0.21.0 | Grok (early, no suffix) | 2026-09-11 | Smooth enemy steering and add hit/land/start reactions (v0.21.0). | master |
+| 0.22.0 | Grok (early, no suffix) | 2026-09-11 | Give each caste its own idle, walk, and reaction tells (v0.22.0). | master |
+| 0.23.0 | Grok (early, no suffix) | 2026-09-11 | Add one-leg scramble and seeded procedural tells (v0.23.0). | master |
+| 0.24.0 | Grok (early, no suffix) | 2026-09-11 | Make one-leg a hop cycle instead of a limp (v0.24.0). | master |
+| 0.25.0 | Grok (early, no suffix) | 2026-09-11 | Athletic overhaul: JKD bounce in every step (v0.25.0). | master |
+| 0.26.0 | Grok (early, no suffix) | 2026-09-11 | Replace sliding locomotion with discrete steps (v0.26.0). | master |
+| 0.26.1 | Grok (early, no suffix) | 2026-09-11 | Soften discrete steps: cosine push, overlap, ease-out (v0.26.1). | master |
+| 0.26.2 | Grok (early, no suffix) | 2026-09-11 | Slow travel and drop the heel on plant (v0.26.2). | master |
+| 0.26.3 | Grok (early, no suffix) | 2026-09-11 | Lean into movement and aim jabs at the look (v0.26.3). | master |
+| 0.26.4 | Grok (early, no suffix) | 2026-09-11 | Aim jabs through the reticle instead of the shoulder camera (v0.26.4). | master |
+| 0.26.5 | Grok (early, no suffix) | 2026-09-11 | Smooth chase camera follow without lagging mouse look (v0.26.5). | master |
+| 0.27.0 | Grok (early, no suffix) | 2026-09-11 | Replace posed dive with a physics ragdoll (v0.27.0). | master |
+| 0.27.1 | Grok (early, no suffix) | 2026-09-11 | Hybrid dive: Superman pose, ragdoll at apex or on dump (v0.27.1). | master |
+| 0.28.0 | Grok (early, no suffix) | 2026-09-11 | Add a rigid-body solver and run dive ragdolls on it (v0.28.0). | master |
+| 0.28.1 | Grok (early, no suffix) | 2026-09-11 | Dump is a footballer shoulder lunge that rolls out (v0.28.1). | master |
+| 0.29.0 | Grok (early, no suffix) | 2026-09-11 | Lock the rig contract and unswap LMB/RMB (v0.29.0). | master |
+| 0.29.1 | Grok (early, no suffix) | 2026-09-11 | Plant soles on the floor and damp walk between steps (v0.29.1). | master |
+| 0.29.2 | Grok (early, no suffix) | 2026-09-11 | Handoff v0.29.2 to Codex for an unrestricted lighting pass. | master |
+| 0.30.0 | Grok (early, no suffix) | 2026-09-10 | v0.30.0 cold-fill lighting pass (do not merge) | PR #22 |
+| 0.30.1 | Grok (early, no suffix) | 2026-09-11 | Note project lead rollback: v0.30.1 stride reverted, playable is v0.30.0. | master |
+| 0.31.0 | Grok (early, no suffix) | 2026-09-11 | Put 0.9.2 walk and fights on the 0.30 body and idle (v0.31.0). | master |
+| 0.31.1 | Grok (early, no suffix) | 2026-09-11 | Swap LMB and RMB to match the back view (v0.31.1). | master |
+| 0.31.2 | Grok (early, no suffix) | 2026-09-11 | Handoff v0.31.2 to Codex. | master |
+| 0.32.0 | Grok (early, no suffix) | 2026-09-11 | docs: hand off v0.32.0 rig correction | master |
+| 0.32.1 | Grok (early, no suffix) | 2026-09-11 | Mark arm and leg loot with LA RA LL RL instead of rings (v0.32.1). | master |
+| 0.32.2 | Grok (early, no suffix) | 2026-09-11 | Lay loot letters flat on the floor like the old ring (v0.32.2). | master |
+| 0.32.3 | Grok (early, no suffix) | 2026-09-11 | Tint loot letters with the ring color and drop the outline (v0.32.3). | master |
+| 0.32.4 | Grok (early, no suffix) | 2026-09-11 | Lay loot letters on the grate with the same pitch as the ring (v0.32.4). | master |
+| 0.32.5 | Grok (early, no suffix) | 2026-09-11 | Make character right always the right arm (v0.32.5). | master |
+| 0.32.6 | Grok (early, no suffix) | 2026-09-11 | RMB punches the arm on the right of the back (v0.32.6). | master |
+| 0.33.0 | Grok (early, no suffix) | 2026-09-11 | Add Alpha scavengers: black, purple visor, steal better arms (v0.33.0). | master |
+| 0.33.1 | Grok (early, no suffix) | 2026-09-12 | Make a lone Alpha fight instead of posing (v0.33.1). | master |
+| 0.34.0 | Grok (early, no suffix) | 2026-09-12 | Point handoff HEAD at the verified v0.34.0 SHA. | master |
+| 0.35.0 | Grok (early, no suffix) | 2026-09-12 | Add visor-colored skate trails from everyone's feet (v0.35.0). | master |
+| 0.36.0 | Grok (early, no suffix) | 2026-09-12 | Restyle Title and Pause as the training-protocol HUD (v0.36.0). | master |
+| 0.36.1 | Grok (early, no suffix) | 2026-09-12 | Stroke 45-degree HUD chamfers on every edge (v0.36.1). | master |
+| 0.37.0 | Grok (early, no suffix) | 2026-09-12 | Record rollback from v0.37.0 to v0.36.1. | master |
+| 0.38.0 | Grok (early, no suffix) | 2026-09-12 | Add big fuzzy skate glow with heel lights (v0.38.0). | master |
+| 0.38.1 | Grok (early, no suffix) | 2026-09-12 | Dim and smooth skate trails into a bold laser (v0.38.1). | master |
+| 0.38.2 | Grok (early, no suffix) | 2026-09-12 | Tighten skate laser and fade the tail (v0.38.2). | master |
+| 0.38.3 | Grok (early, no suffix) | 2026-09-12 | Dim heel glow and taper laser brightness along its length (v0.38.3). | master |
+| 0.39.0 | Grok (early, no suffix) | 2026-09-12 | Add live lights for skate, buster impact, and heat (v0.39.0). | master |
+| 0.40.0 | Grok (early, no suffix) | 2026-09-12 | docs: hand off v0.40.0 lighting performance | master |
+| 0.41.0 | Grok (early, no suffix) | 2026-09-12 | Flash heat lights for one frame on damage (v0.41.0). | master |
+| 0.42.0 | Grok (early, no suffix) | 2026-09-12 | Render the pit at 480p and keep the HUD native (v0.42.0). | master |
+| 0.43.0 | Grok (early, no suffix) | 2026-09-12 | Keep skate lamps with short falloff and cut frame tax (v0.43.0). | master |
+| 0.43.1 | Grok (early, no suffix) | 2026-09-12 | Restore native pit resolution and turn shadows off (v0.43.1). | master |
+| 0.44.0 | Grok (early, no suffix) | 2026-09-12 | Tighten skate lamps and make boot plates glow (v0.44.0). | master |
+| 0.45.0 | Grok (early, no suffix) | 2026-09-12 | Alpha legs first, visor weapon glints, molten heat (v0.45.0). | master |
+| 0.46.0 | Grok (early, no suffix) | 2026-09-12 | docs: hand off v0.46.0 render performance | master |
+| 0.46.1 | Grok (early, no suffix) | 2026-09-12 | Disable all real lamps for a lights-off test (v0.46.1). | master |
+| 0.46.2 | Grok (early, no suffix) | 2026-09-12 | Restore arena lamps and keep skate/buster dark (v0.46.2). | master |
+| 0.46.3 | Grok (early, no suffix) | 2026-09-12 | Turn skate lamps back on (v0.46.3). | master |
+| 0.46.4 | Grok (early, no suffix) | 2026-09-12 | Keep one skate lamp per boot and drop the trail lamp (v0.46.4). | master |
+| 0.47.0 | Grok (early, no suffix) | 2026-09-12 | Put gold caste letters in front of the chest orbs (v0.47.0). | master |
+| 0.47.1 | Grok (early, no suffix) | 2026-09-12 | Beef up chest letters and slam the hammer dump forward (v0.47.1). | master |
+| 0.47.2 | Grok (early, no suffix) | 2026-09-12 | Mixed-case chest letters and flat black orbs (v0.47.2). | master |
+| 0.47.3 | Grok (early, no suffix) | 2026-09-12 | Make chest letters emissive like visors (v0.47.3). | master |
+| 0.47.4 | Grok (early, no suffix) | 2026-09-12 | Add a faint blue rim light (v0.47.4). | master |
+| 0.47.5 | Grok (early, no suffix) | 2026-09-12 | Keep the laser above the grate and the blue rim off the floor (v0.47.5). | master |
+| 0.48.0 | Grok (early, no suffix) | 2026-09-12 | Make the hammer dump a Shoryuken uppercut (v0.48.0). | master |
+| 0.48.1 | Grok (early, no suffix) | 2026-09-12 | Add a 360 corkscrew to the hammer uppercut (v0.48.1). | master |
+| 0.48.2 | Grok (early, no suffix) | 2026-09-12 | Halve the uppercut hop and plant idle feet (v0.48.2). | master |
+| 0.48.3 | Grok (early, no suffix) | 2026-09-12 | Replace the 360 with a 45-degree right twist (v0.48.3). | master |
+| 0.48.4 | Grok (early, no suffix) | 2026-09-12 | Add Lights pause menu in Test and wave (v0.48.4). | master |
+| 0.48.5 | Grok (early, no suffix) | 2026-09-12 | Freeze skate lamps in a boot pool so first strafe does not hitch (v0.48.5). | master |
+| 0.48.6 | Grok (early, no suffix) | 2026-09-12 | Share a 48-light bank; overheat only the socket balls (v0.48.6). | master |
+| 0.48.7 | Grok (early, no suffix) | 2026-09-12 | Swell heat down the limb with 1-3 bank lamps (v0.48.7). | master |
+| 0.48.8 | Grok (early, no suffix) | 2026-09-12 | Hammer heat, opposite dump yaws, purple Edge, quench sockets (v0.48.8). | master |
+| 0.48.9 | Grok (early, no suffix) | 2026-09-12 | Restore 4s hammer overheat; cherry glow is visual only (v0.48.9). | master |
+| 0.48.10 | Grok (early, no suffix) | 2026-09-12 | 80° dump by caste; lava wind glow (v0.48.10). | master |
+| 0.48.11 | Grok (early, no suffix) | 2026-09-12 | Restore title after crash; no throw loop (v0.48.11). | master |
+| 0.48.12 | Grok (early, no suffix) | 2026-09-12 | Blend visible poses between 60Hz ticks (v0.48.12). | master |
+| 0.48.13 | Grok (early, no suffix) | 2026-09-12 | Keep planted height and camera facing in pose blend (v0.48.13). | master |
+| 0.48.14 | Grok (early, no suffix) | 2026-09-12 | Restore v0.48.14; drop the v0.48.15 L/R tree. | master |
+| 0.48.15 | Grok (early, no suffix) | 2026-09-12 | Restore v0.48.14; drop the v0.48.15 L/R tree. | master |
+| 0.49.0 | Grok (early, no suffix) | 2026-09-12 | v0.49.0 native PlayCanvas pit (do not merge) | PR #24 |
+| 0.50.0 | Grok (early, no suffix) | 2026-09-12 | Snapshot posing, hairline gizmos, armor-box limbs (v0.50.0). | master |
+| 0.50.1 | Grok (early, no suffix) | 2026-09-12 | Make hairline gizmos easy to click (v0.50.1). | master |
+| 0.50.2 | Grok (early, no suffix) | 2026-09-12 | Match limb boxes to old cylinder size (v0.50.2). | master |
+| 0.50.3 | Grok (early, no suffix) | 2026-09-12 | Spherical fuzzy fireball at laser impact (v0.50.3). | master |
+| 0.50.4 | Grok (early, no suffix) | 2026-09-12 | Garage is just the character on black (v0.50.4). | master |
+| 0.50.5 | Grok (early, no suffix) | 2026-09-12 | Garage background color picker (v0.50.5). | master |
+| 0.51.0 | Grok (early, no suffix) | 2026-09-12 | Garage undo and IK foot/hand handles (v0.51.0). | master |
+| 0.51.1 | Grok (early, no suffix) | 2026-09-12 | Keep garage WebGL alive when returning to Title (v0.51.1). | master |
+| 0.52.0 | Grok (early, no suffix) | 2026-09-12 | Elbow/knee handles, twist rings, Save-to-pit (v0.52.0). | master |
+| 0.52.1 | Grok (early, no suffix) | 2026-09-12 | Rotation rings follow the mouse around the circle (v0.52.1). | master |
+| 0.52.2 | Grok (early, no suffix) | 2026-09-12 | Raise ordinary walk speed 25 percent and restore v0.52.2 enemy carriage | master |
+| 0.53.0 | Grok (early, no suffix) | 2026-09-12 | Effects menu and stage depth of field (v0.53.0). | master |
+| 0.53.1 | Grok (early, no suffix) | 2026-09-12 | Widen stage DoF so the player ring stays sharp (v0.53.1). | master |
+| 0.53.2 | Grok (early, no suffix) | 2026-09-12 | Dial stage DoF back further (v0.53.2). | master |
+| 0.53.3 | Grok (early, no suffix) | 2026-09-12 | Bloom after DoF so ambient glow survives (v0.53.3). | master |
+| 0.54.0 | Grok (early, no suffix) | 2026-09-12 | SMAA after bloom with Effects toggle (v0.54.0). | master |
+| 0.54.1 | Grok (early, no suffix) | 2026-09-12 | DoF Amount/Far sliders; SMAA starts off (v0.54.1). | master |
+| 0.54.2 | Grok (early, no suffix) | 2026-09-12 | Run SMAA before bloom so it does not dim the pit (v0.54.2). | master |
+| 0.55.0 | Grok (early, no suffix) | 2026-09-12 | Garage dump snapshots auto-save and drive the pit dump (v0.55.0). | master |
+| 0.55.1 | Grok (early, no suffix) | 2026-09-12 | Hold dump snapshots in the pit and stop caching empty looks (v0.55.1). | master |
+| 0.56.0 | Grok (early, no suffix) | 2026-09-13 | Dump leg editor: pit dump in garage, legs-only shots, playback speed (v0.56.0). | master |
+| 0.56.1 | Grok (early, no suffix) | 2026-09-13 | Freeze dump frames while posing so the clip cannot wipe legs (v0.56.1). | master |
+| 0.57.0 | Grok (early, no suffix) | 2026-09-13 | Garage APEX pose; dump animates around jump height (v0.57.0). | master |
+| 0.57.1 | Grok (early, no suffix) | 2026-09-13 | Lift the forward run: higher thighs, more shin tuck (v0.57.1). | master |
+| 0.57.2 | Grok (early, no suffix) | 2026-09-12 | v0.57.2 anchor (merge to master) | PR #25 |
+| 0.57.3 | Grok (early, no suffix) | 2026-09-13 | APEX uses the player Zeta model (v0.57.3). | master |
+| 0.57.4 | Grok (early, no suffix) | 2026-09-13 | Swap chest glyphs for the project lead α β Y δ ε Z sheet (v0.57.4). | master |
+| 0.57.5 | Grok (early, no suffix) | 2026-09-13 | Handoff: v0.57.5 labeled glyphs. | master |
+| 0.57.6 | Grok (early, no suffix) | 2026-09-13 | Stop sharing chest glyph textures across pit and garage (v0.57.6). | master |
+| 0.58.0 | Grok (early, no suffix) | 2026-09-13 | Title boots under two seconds of black, then cuts to FFA already fighting (v0.58.0). | master |
+| 0.58.1 | Grok (early, no suffix) | 2026-09-13 | Truck the title camera 10% right so Zeta sits left (v0.58.1). | master |
+| 0.58.2 | Grok (early, no suffix) | 2026-09-13 | Title FFA lethal; Zeta hammer juggle; loot/knock/dump fixes (v0.58.2). | master |
+| 0.58.3 | Grok (early, no suffix) | 2026-09-13 | Ship native SEVER boot mark and title-brawl 2x damage (v0.58.3). | master |
+| 0.58.4 | Grok (early, no suffix) | 2026-09-13 | Ship dump-by-chest, FFA, 75% walk, ink, and title jabbers (v0.58.4). | master |
+| 0.58.5 | Grok (early, no suffix) | 2026-09-13 | Restore the 0.58.5 jab and punch poses (v0.67.3). | master |
+| 0.58.6 | Grok (early, no suffix) | 2026-09-13 | Ship hybrid look: cel characters, Phong pit (v0.58.6). | master |
+| 0.58.7 | Grok (early, no suffix) | 2026-09-13 | Ship soft pit posterize, keep fighter cel (v0.58.7). | master |
+| 0.58.8 | Grok (early, no suffix) | 2026-09-13 | Ship pixel pit reflections and divine hammer glow (v0.58.8). | master |
+| 0.58.9 | Grok (early, no suffix) | 2026-09-13 | Ship leftover waist hide on chestless and rolling heads (v0.58.9). | master |
+| 0.59.0 | Grok (early, no suffix) | 2026-09-13 | Ship pit Phong, Delta plant-wind-dump, and 2s cold hammer wind (v0.59.0). | master |
+| 0.59.1 | Grok (early, no suffix) | 2026-09-13 | Ship dump damage x2 after 2s of hammer wind (v0.59.1). | master |
+| 0.60.0 | Grok (early, no suffix) | 2026-09-13 | Ship dump x3, skull ram, Alpha kit/wind, headless brains, hijack facing (v0.60.0). | master |
+| 0.61.0 | Grok (early, no suffix) | 2026-09-13 | Ship cel-off, headed heat lock, Beta plant, Alpha pats, committed jabber (v0.61.0). | master |
+| 0.61.1 | Grok (early, no suffix) | 2026-09-13 | Ship shorter faster steps and forward +10% (v0.61.1). | master |
+| 0.61.2 | Grok (early, no suffix) | 2026-09-13 | Ship faster rounder gait with higher swing feet (v0.61.2). | master |
+| 0.61.3 | Grok (early, no suffix) | 2026-09-13 | Ship grenade-cook jabber with stretched 2x lunge (v0.61.3). | master |
+| 0.62.0 | Grok (early, no suffix) | 2026-09-13 | Ship run×2, Zeta APEX idle, crawl/limp hops (v0.62.0). | master |
+| 0.62.1 | Grok (early, no suffix) | 2026-09-13 | Ship Zeta lookbook bake so Apex idle writes into the pit (v0.62.1). | master |
+| 0.62.2 | Grok (early, no suffix) | 2026-09-13 | Ship tiny idle breathe and bake Zeta stand (v0.62.2). | master |
+| 0.63.0 | Grok (early, no suffix) | 2026-09-13 | Ship grounded walk, whiff recovery, dump feint, and hitstop (v0.63.0). | master |
+| 0.63.1 | Grok (early, no suffix) | 2026-09-13 | Ship stand walk +10% and run +20% (v0.63.1). | master |
+| 0.64.0 | Grok (early, no suffix) | 2026-09-13 | Ship jab hook combo and split walk/run gaits (v0.64.0). | master |
+| 0.64.1 | Grok (early, no suffix) | 2026-09-13 | Ship camera-free hitstop (v0.64.1). | master |
+| 0.65.0 | Grok (early, no suffix) | 2026-09-13 | Ship click jab as a single APEX lunge pose (v0.65.0). | master |
+| 0.65.1 | Grok (early, no suffix) | 2026-09-13 | Ship Apex torso move and waist rotate handles (v0.65.1). | master |
+| 0.65.2 | Grok (early, no suffix) | 2026-09-13 | Ship 75% walk on the current motor (v0.65.2). | master |
+| 0.66.0 | Grok (early, no suffix) | 2026-09-13 | v0.66.0 authored locomotion workbench (do not merge) | PR #27 |
+| 0.67.0 | Grok (early, no suffix) | 2026-09-13 | Ship Codex anims with 0.58.5 movement and mash jabs (v0.67.0). | master |
+| 0.67.1 | Grok (early, no suffix) | 2026-09-13 | Ship one-at-a-time player jab queue (v0.67.1). | master |
+| 0.67.2 | Grok (early, no suffix) | 2026-09-13 | Ship faster jabs and a shorter queue gap (v0.67.2). | master |
+| 0.67.3 | Grok (early, no suffix) | 2026-09-13 | Restore the 0.58.5 jab and punch poses (v0.67.3). | master |
+| 0.68.0 | Grok (early, no suffix) | 2026-09-13 | Ship shoulder-aim jabs and Alpha jabber hunt (v0.68.0). | master |
+| 0.68.1 | Grok (early, no suffix) | 2026-09-13 | Ship headless Alpha aggression and player dump-juggle (v0.68.1). | master |
+| 0.68.2 | Grok (early, no suffix) | 2026-09-13 | Ship dump-through-iframes and dimmer divine glow (v0.68.2). | master |
+| 0.68.3 | Grok (early, no suffix) | 2026-09-13 | Ship title pit-orbit camera (v0.68.3). | master |
+| 0.68.4 | Grok (early, no suffix) | 2026-09-13 | Ship a free title orbit with no camera grabs (v0.68.4). | master |
+| 0.68.5 | Grok (early, no suffix) | 2026-09-13 | Aim title Zeta busters at enemies, not the camera (v0.68.5). | master |
+| 0.68.6 | Grok (early, no suffix) | 2026-09-13 | Roll Beta's brace shield upright (v0.68.6). | master |
+| 0.68.7 | Grok (early, no suffix) | 2026-09-13 | Load Beta brace into APEX (v0.68.7). | master |
+| 0.68.8 | Grok (early, no suffix) | 2026-09-13 | Pan APEX with right-drag on screen axes (v0.68.8). | master |
+| 0.68.9 | Grok (early, no suffix) | 2026-09-13 | Invert APEX right-drag vertical pan (v0.68.9). | master |
+| 0.68.10 | Grok (early, no suffix) | 2026-09-13 | Default APEX viewer background to perfect grey (v0.68.10). | master |
+| 0.68.11 | Grok (early, no suffix) | 2026-09-13 | Bake the APEX Beta brace door into the pit (v0.68.11). | master |
+| 0.68.12 | Grok (early, no suffix) | 2026-09-13 | Center the rest shield on the wrist; keep APEX tilt for brace (v0.68.12). | master |
+| 0.69.0 | Grok (early, no suffix) | 2026-09-13 | v0.69.0 continuous attacks, planted footwork and localized motion trails | master |
+| 0.69.1 | Grok (early, no suffix) | 2026-09-13 | v0.69.1 restore fighting gait and correct continuous attack motion (do not merge) | PR #28 |
+| 0.69.2 | Grok (early, no suffix) | 2026-09-13 | v0.69.2 walking foot timing (do not merge) | PR #29 |
+| 0.69.3 | Grok (early, no suffix) | 2026-09-13 | Add a thin loading bar to splash and title curtain (v0.69.3). | master |
+| 0.69.4 | Grok (early, no suffix) | 2026-09-13 | Put three furnace stripes on Beta's back (v0.69.4). | master |
+| 0.69.5 | Grok (early, no suffix) | 2026-09-13 | v0.69.5 athletic walking and neutral stances (do not merge) | PR #30 |
+| 0.69.6 | Grok (early, no suffix) | — | (version seen only in branch name: codex/walk-pace-v0696) | branch |
+| 0.69.7 | Grok (early, no suffix) | 2026-09-13 | v0.69.7: faster run-derived walking and historical enemy arms | PR #31 |
+| 0.69.8 | Grok (early, no suffix) | 2026-09-13 | Keep one loading bar that never blanks or resets (v0.69.8). | master |
+| 0.69.9 | Grok (early, no suffix) | 2026-09-13 | Make intro Zeta a god-gamer that hijacks Betas (v0.69.9). | master |
+| 0.69.10 | Grok (early, no suffix) | 2026-09-13 | Save input remaps as the new default (v0.69.10). | master |
+| 0.69.11 | Grok (early, no suffix) | 2026-09-13 | Freeze only the attacker and defender on hitstop (v0.69.11). | master |
+| 0.69.12 | Grok (early, no suffix) | 2026-09-13 | Give each caste its own headed brain (v0.69.12). | master |
+| 0.69.13 | Grok (early, no suffix) | 2026-09-14 | v0.69.13: new UI and saved Beta on the original arena | PR #33 |
+| 0.69.14 | Grok (early, no suffix) | 2026-09-14 | Use the project lead SEVER cover for OG and X banner (v0.69.14). | master |
+| 0.69.15 | Grok (early, no suffix) | 2026-09-14 | Restore the 0.69.15 chase camera and fold Mastermind's start (v0.69.43g). | master |
+| 0.69.16 | Grok (early, no suffix) | 2026-09-14 | Wheel the slap around the shoulder and cock the torso (v0.69.16). | master |
+| 0.69.17 | Grok (early, no suffix) | 2026-09-14 | Match the slap to the 5-frame figure (v0.69.17). | master |
+| 0.69.18 | Grok (early, no suffix) | 2026-09-14 | v0.69.18: drive Jabber slap through a verified character-space arc | master |
+| 0.69.20 | Grok (early, no suffix) | 2026-09-14 | v0.69.20: cinematic full-body Jabber slap and sideways crowd impact | PR #34 |
+| 0.69.21 | Grok (early, no suffix) | 2026-09-15 | Keep loot where it fell and lift knockdowns off the floor (v0.69.21). | master |
 | 0.69.21a | Other (a) | 2026-09-15 | v0.69.21a Grok Boss sandbox | PR #36 |
 | 0.69.21b | Other (b) | 2026-09-15 | v0.69.21b Codex: Mastermind boss introduction (separate interpretation) | PR #35 |
-| 0.69.22 | No suffix | 2026-09-15 | Fling the Jabber slap as a fast physics muppet whip (v0.69.22). | master |
+| 0.69.22 | Grok (early, no suffix) | 2026-09-15 | Fling the Jabber slap as a fast physics muppet whip (v0.69.22). | master |
 | 0.69.22c | ChatGPT | 2026-09-15 | v0.69.22c: Mastermind watches during normal waves | PR #38 |
-| 0.69.23 | No suffix | 2026-09-15 | Restore v0.9.2 jabbers and toss the slap (v0.69.23). | master |
-| 0.69.24 | No suffix | 2026-09-15 | Add Codex 21b Mastermind Boss onto the 0.9.2 jabber playable (v0.69.24). | master |
-| 0.69.25 | No suffix | 2026-09-15 | Dim hammer glow and pop strike/gamma impact lights (v0.69.25). | master |
-| 0.69.26 | No suffix | 2026-09-15 | Wobble Gamma beams around center mass and assist rams in the view cone (v0.69.26). | master |
-| 0.69.27 | No suffix | 2026-09-15 | Switch busters from hold-beams to click-bolts at 144 BPM (v0.69.27). | master |
-| 0.69.28 | No suffix | 2026-09-15 | Double buster bolt speed, length, and fire rate (v0.69.28). | master |
-| 0.69.29 | No suffix | 2026-09-15 | Auto-fire buster bolts at 864 BPM (v0.69.29). | master |
-| 0.69.30 | No suffix | 2026-09-15 | Replace the pit grate with the hatch plate and bump/normal maps (v0.69.30). | master |
-| 0.69.31 | No suffix | 2026-09-15 | Lay down the dark hatch as a glossy flat floor (v0.69.31). | master |
-| 0.69.32 | No suffix | 2026-09-15 | Restore the grate, tighten ram/hijack assist, add tiny bolt spread (v0.69.32). | master |
-| 0.69.33 | No suffix | 2026-09-15 | Seat buster bolts on the muzzle (v0.69.33). | master |
+| 0.69.23 | Grok (early, no suffix) | 2026-09-15 | Restore v0.9.2 jabbers and toss the slap (v0.69.23). | master |
+| 0.69.24 | Grok (early, no suffix) | 2026-09-15 | Add Codex 21b Mastermind Boss onto the 0.9.2 jabber playable (v0.69.24). | master |
+| 0.69.25 | Grok (early, no suffix) | 2026-09-15 | Dim hammer glow and pop strike/gamma impact lights (v0.69.25). | master |
+| 0.69.26 | Grok (early, no suffix) | 2026-09-15 | Wobble Gamma beams around center mass and assist rams in the view cone (v0.69.26). | master |
+| 0.69.27 | Grok (early, no suffix) | 2026-09-15 | Switch busters from hold-beams to click-bolts at 144 BPM (v0.69.27). | master |
+| 0.69.28 | Grok (early, no suffix) | 2026-09-15 | Double buster bolt speed, length, and fire rate (v0.69.28). | master |
+| 0.69.29 | Grok (early, no suffix) | 2026-09-15 | Auto-fire buster bolts at 864 BPM (v0.69.29). | master |
+| 0.69.30 | Grok (early, no suffix) | 2026-09-15 | Replace the pit grate with the hatch plate and bump/normal maps (v0.69.30). | master |
+| 0.69.31 | Grok (early, no suffix) | 2026-09-15 | Lay down the dark hatch as a glossy flat floor (v0.69.31). | master |
+| 0.69.32 | Grok (early, no suffix) | 2026-09-15 | Restore the grate, tighten ram/hijack assist, add tiny bolt spread (v0.69.32). | master |
+| 0.69.33 | Grok (early, no suffix) | 2026-09-15 | Seat buster bolts on the muzzle (v0.69.33). | master |
 | 0.69.34c | ChatGPT | 2026-09-15 | v0.69.34c: combine .33 gameplay with wave-mode Mastermind | PR #39 |
 | 0.69.34g | Grok | 2026-09-15 | Restore the v0.69.34g chase camera and keep current DoF (v0.69.45g). | master |
 | 0.69.35c | ChatGPT | 2026-09-15 | v0.69.35c: live DoF controls for the ring and Mastermind | PR #40 |
@@ -443,4 +442,4 @@ Notes:
 | 0.69.208d | Dot (ChatGPT agent) | 2026-11-30 | SEVER 0.69.208d: true 3D rigid-body loot physics | PR #150 |
 | 0.69.209d | Dot (ChatGPT agent) | 2026-11-30 | SEVER 0.69.209d: repair Loop 6 repeat seam | PR #151 |
 | 0.69.210d | Dot (ChatGPT agent) | 2026-11-30 | SEVER 0.69.210d: detached limbs settle and articulate | PR #152 |
-| 0.70.1 | No suffix | 2026-09-13 | v0.70.1: industrial rendering with smooth gray plastic floor | PR #32 |
+| 0.70.1 | Grok (early, no suffix) | 2026-09-13 | v0.70.1: industrial rendering with smooth gray plastic floor | PR #32 |
