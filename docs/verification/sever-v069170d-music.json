@@ -1,0 +1,933 @@
+{
+  "version": "170d",
+  "format": "Ogg Opus stereo, 48000 Hz",
+  "original_run_track_unchanged": false,
+  "reference_loop_LUFS_I": -14.8,
+  "method": "Preserve all source intro and loop anchors; repair five tails with a stereo complementary raised-cosine overlap into the native lead-in, held for roughly a beat through the wrap. No pitch or timing change and no source MP3 included.",
+  "validation": "Verified final FFmpeg sample counts, peak, loudness, and intro/wrap seams; compared spectral and transient envelope against native incoming phrasing. No human listening asserted.",
+  "tracks": [
+    {
+      "id": "alt-00",
+      "source": "SEVER\u3000LOOP\u30000.mp3",
+      "source_sha256": "1aae5f5b9841c9701f15e5be7e85b2217100784361904e44e1a3c5c5a59e549a",
+      "source_intro_frames": 2643388,
+      "source_loop_end_frame_exclusive": 5684820,
+      "fade_frames": 46058,
+      "estimated_BPM": 125.061,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.4,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.3,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.006171569228172302,
+          0.027366511523723602
+        ],
+        "jump_per_local_diff_rms": [
+          0.20413045585155487,
+          0.935522198677063
+        ],
+        "level_delta_db": -1.4678235683774497
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.016723453998565674,
+          0.007712814956903458
+        ],
+        "jump_per_local_diff_rms": [
+          0.5538311004638672,
+          0.2641322612762451
+        ],
+        "level_delta_db": -1.4437255005959015
+      },
+      "files": [
+        {
+          "file": "alt-00-intro.ogg",
+          "bytes": 708939,
+          "sha256": "6077f020788996846e0a507f943d6be09a9b4de471d17132da63c8a4d28e4f62",
+          "decoded_frames": 2643388,
+          "peak_dbfs": -5.078
+        },
+        {
+          "file": "alt-00-loop.ogg",
+          "bytes": 844875,
+          "sha256": "d8653e2ac4117635d19fd6bc95d88316410e4667b960a4938e7f1bbc849fdf9d",
+          "decoded_frames": 3041432,
+          "peak_dbfs": -4.289
+        }
+      ]
+    },
+    {
+      "id": "alt-01",
+      "source": "SEVER\u3000LOOP\u30001.mp3",
+      "source_sha256": "cb0852df8dcbad2251d8c219589bab3ef4368ef720d6f6d2f4db955c49782780",
+      "source_intro_frames": 2401208,
+      "source_loop_end_frame_exclusive": 6284224,
+      "fade_frames": 23546,
+      "estimated_BPM": 122.314,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.8,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.7,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.01004336029291153,
+          0.00534028559923172
+        ],
+        "jump_per_local_diff_rms": [
+          0.24172385036945343,
+          0.12788505852222443
+        ],
+        "level_delta_db": -1.5271881860348093
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.014397867023944855,
+          0.011396072804927826
+        ],
+        "jump_per_local_diff_rms": [
+          0.34809157252311707,
+          0.2748648524284363
+        ],
+        "level_delta_db": -1.4735082668433406
+      },
+      "files": [
+        {
+          "file": "alt-01-intro.ogg",
+          "bytes": 690032,
+          "sha256": "1c341e2d52d39a66c8b981ed21c06b8663fd3dace8496c25887f7d3110b649f8",
+          "decoded_frames": 2401208,
+          "peak_dbfs": -4.026
+        },
+        {
+          "file": "alt-01-loop.ogg",
+          "bytes": 1081258,
+          "sha256": "a009afd91d734c152d3a47b703181615f2a8ee45ba78ade8a620e5920c721000",
+          "decoded_frames": 3883016,
+          "peak_dbfs": -4.749
+        }
+      ]
+    },
+    {
+      "id": "alt-02",
+      "source": "SEVER\u3000LOOP\u30002.mp3",
+      "source_sha256": "737a0136ce8d6595e691aab1c3b3584941315dc16b70c706d9980279acb29859",
+      "source_intro_frames": 2071427,
+      "source_loop_end_frame_exclusive": 6679145,
+      "fade_frames": 35998,
+      "estimated_BPM": 120.007,
+      "opus_nominal_kbps": 112,
+      "level_gain_db": 0.2,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.8,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0011983513832092285,
+          0.004715323448181152
+        ],
+        "jump_per_local_diff_rms": [
+          0.07513158768415451,
+          0.3085660934448242
+        ],
+        "level_delta_100ms_db": -0.3885638902119307
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.018115729093551636,
+          0.002777695655822754
+        ],
+        "jump_per_local_diff_rms": [
+          1.1347954273223877,
+          0.17986787855625153
+        ],
+        "level_delta_100ms_db": -0.503164404687541
+      },
+      "files": [
+        {
+          "file": "alt-02-intro.ogg",
+          "bytes": 665498,
+          "sha256": "4c4c3000130a327ecb31cdaec939805ba55014c98222087cca2895c7299d1f08",
+          "decoded_frames": 2071427,
+          "peak_dbfs": -3.931
+        },
+        {
+          "file": "alt-02-loop.ogg",
+          "bytes": 1463001,
+          "sha256": "1945bfbe97e2726af2988a4e1aaa4208b7f0b4bcaf2b57f8cb73c1286b7999f1",
+          "decoded_frames": 4607718,
+          "peak_dbfs": -4.862
+        }
+      ],
+      "native_preroll_hold_frames": 23999
+    },
+    {
+      "id": "alt-03",
+      "source": "SEVER\u3000LOOP\u30003.mp3",
+      "source_sha256": "1c1c1a9a6deb35ea60c8dcb33f2876b68ca32406d1625d1089819a05d81fa929",
+      "source_intro_frames": 831555,
+      "source_loop_end_frame_exclusive": 5702641,
+      "fade_frames": 29274,
+      "estimated_BPM": 122.974,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.6,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -3.0,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.007948905229568481,
+          0.0011139661073684692
+        ],
+        "jump_per_local_diff_rms": [
+          0.4886571168899536,
+          0.06792832911014557
+        ],
+        "level_delta_100ms_db": 4.84764715826906
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.0035467594861984253,
+          0.006317883729934692
+        ],
+        "jump_per_local_diff_rms": [
+          0.21825119853019714,
+          0.3850814700126648
+        ],
+        "level_delta_100ms_db": 4.802851226810841
+      },
+      "files": [
+        {
+          "file": "alt-03-intro.ogg",
+          "bytes": 235470,
+          "sha256": "ecbe0cdb3646410dc36c0606ba688eb890a9907a0256714857b1e26df6dbb0b4",
+          "decoded_frames": 831555,
+          "peak_dbfs": -3.662
+        },
+        {
+          "file": "alt-03-loop.ogg",
+          "bytes": 1472976,
+          "sha256": "1aff208756182c9f523b7b44b151a40bd1ef723bcfff683cd8f73b69048cbcf7",
+          "decoded_frames": 4871086,
+          "peak_dbfs": -3.012
+        }
+      ],
+      "native_preroll_hold_frames": 23420
+    },
+    {
+      "id": "alt-04",
+      "source": "SEVER\u3000LOOP\u30004.mp3",
+      "source_sha256": "14d9941dab39742d5172f593ae638e89bdd0bb69389e62d208bad70370dda7c9",
+      "source_intro_frames": 1107611,
+      "source_loop_end_frame_exclusive": 4036257,
+      "fade_frames": 22789,
+      "estimated_BPM": 126.379,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 1.3,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -3.6,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.004361579194664955,
+          0.017334111034870148
+        ],
+        "jump_per_local_diff_rms": [
+          0.14607840776443481,
+          0.5692033171653748
+        ],
+        "level_delta_db": -0.7846467173440261
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.00013696029782295227,
+          0.0023988932371139526
+        ],
+        "jump_per_local_diff_rms": [
+          0.00459436746314168,
+          0.07886280864477158
+        ],
+        "level_delta_db": -0.7709000968508538
+      },
+      "files": [
+        {
+          "file": "alt-04-intro.ogg",
+          "bytes": 282535,
+          "sha256": "c0a0d06ff5cbe7214aa717fdbb9dba57b33f10da63b94205f96070757922560d",
+          "decoded_frames": 1107611,
+          "peak_dbfs": -3.994
+        },
+        {
+          "file": "alt-04-loop.ogg",
+          "bytes": 758393,
+          "sha256": "21bb267b0f359c9a1ce3f1af2609bf913b07277636babfd3aaccb6dad35d7261",
+          "decoded_frames": 2928646,
+          "peak_dbfs": -3.621
+        }
+      ]
+    },
+    {
+      "id": "alt-05",
+      "source": "SEVER\u3000LOOP\u30005.mp3",
+      "source_sha256": "e3c7e9f35b07cbad87d91d5223b0285563225eebbc117caad5a96bd500d10b9e",
+      "source_intro_frames": 778755,
+      "source_loop_end_frame_exclusive": 6791669,
+      "fade_frames": 39277,
+      "estimated_BPM": 128.32,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 1.5,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -3.4,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.020125452429056168,
+          0.006170535460114479
+        ],
+        "jump_per_local_diff_rms": [
+          0.5775641202926636,
+          0.19495275616645813
+        ],
+        "level_delta_100ms_db": 0.9841977770593501
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.03188176453113556,
+          0.0006670765578746796
+        ],
+        "jump_per_local_diff_rms": [
+          0.9179007411003113,
+          0.021049289032816887
+        ],
+        "level_delta_100ms_db": 0.7931142592824838
+      },
+      "files": [
+        {
+          "file": "alt-05-intro.ogg",
+          "bytes": 202078,
+          "sha256": "d6f4941dc4c79895696e85bc8648727d622198fad8ec08e3390c216b454ad98e",
+          "decoded_frames": 778755,
+          "peak_dbfs": -3.846
+        },
+        {
+          "file": "alt-05-loop.ogg",
+          "bytes": 1539001,
+          "sha256": "cfeddf3b75cbff41281e30bf9edf748ce4fbc349a5299064229232fab25b074b",
+          "decoded_frames": 6012914,
+          "peak_dbfs": -3.519
+        }
+      ],
+      "native_preroll_hold_frames": 22444
+    },
+    {
+      "id": "alt-06",
+      "source": "SEVER\u3000LOOP\u30006.mp3",
+      "source_sha256": "c7a62615310596b5940b6048732d217930d0cbfcdc770adc474c5a29806f6c3c",
+      "source_intro_frames": 1930768,
+      "source_loop_end_frame_exclusive": 6365064,
+      "fade_frames": 23096,
+      "estimated_BPM": 124.695,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.6,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.6,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0039140935987234116,
+          0.005389057099819183
+        ],
+        "jump_per_local_diff_rms": [
+          0.15137173235416412,
+          0.21384112536907196
+        ],
+        "level_delta_db": 2.828968494227766
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.004211138933897018,
+          0.0005061738193035126
+        ],
+        "jump_per_local_diff_rms": [
+          0.16247043013572693,
+          0.020057452842593193
+        ],
+        "level_delta_db": 2.7757959300285764
+      },
+      "files": [
+        {
+          "file": "alt-06-intro.ogg",
+          "bytes": 521177,
+          "sha256": "ec15c7a94b76cdb9249931c2c0c8e8dd9ad8e3db92f8a20dca7af6f904a5be75",
+          "decoded_frames": 1930768,
+          "peak_dbfs": -4.411
+        },
+        {
+          "file": "alt-06-loop.ogg",
+          "bytes": 1185250,
+          "sha256": "b811d734de86be5d925e20ad6d6d30ca5a45ac5f998c43d9ecb7dc8cac9319b9",
+          "decoded_frames": 4434296,
+          "peak_dbfs": -4.716
+        }
+      ]
+    },
+    {
+      "id": "alt-07",
+      "source": "SEVER\u3000LOOP\u30007.mp3",
+      "source_sha256": "ebb16f3bbef92ba3190ce1339684ba0ba511753b1a3deb22b6e7a1421348544a",
+      "source_intro_frames": 2315034,
+      "source_loop_end_frame_exclusive": 5662326,
+      "fade_frames": 34860,
+      "estimated_BPM": 123.926,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.9,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.0,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0026619061827659607,
+          0.00978853553533554
+        ],
+        "jump_per_local_diff_rms": [
+          0.10475502163171768,
+          0.38759294152259827
+        ],
+        "level_delta_100ms_db": -2.730973502375316
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.013013109564781189,
+          0.006276726722717285
+        ],
+        "jump_per_local_diff_rms": [
+          0.5090938210487366,
+          0.2495754063129425
+        ],
+        "level_delta_100ms_db": -2.8066578020438397
+      },
+      "files": [
+        {
+          "file": "alt-07-intro.ogg",
+          "bytes": 597073,
+          "sha256": "c706f6e0163ddc206f635a920d8bba81b9e1e9c32c9ae96c45992a7c94ed29cc",
+          "decoded_frames": 2315034,
+          "peak_dbfs": -4.584
+        },
+        {
+          "file": "alt-07-loop.ogg",
+          "bytes": 885500,
+          "sha256": "8a66c948da60d5d5b957af5e50b834e0ea50f2f4fc83eb56d29dcb06190699b8",
+          "decoded_frames": 3347292,
+          "peak_dbfs": -3.965
+        }
+      ],
+      "native_preroll_hold_frames": 23240
+    },
+    {
+      "id": "alt-08",
+      "source": "SEVER\u3000LOOP\u30008.mp3",
+      "source_sha256": "9095ef52b725b05e1e6906cca53f9d7e27246d62810ea17f5d8ece52d637d27d",
+      "source_intro_frames": 2662602,
+      "source_loop_end_frame_exclusive": 5993280,
+      "fade_frames": 11812,
+      "estimated_BPM": 121.912,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.9,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -5.2,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.010722503066062927,
+          0.00495561957359314
+        ],
+        "jump_per_local_diff_rms": [
+          0.2674320340156555,
+          0.1169261783361435
+        ],
+        "level_delta_db": 3.2979297336007
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.004205435514450073,
+          0.013489678502082825
+        ],
+        "jump_per_local_diff_rms": [
+          0.10525364428758621,
+          0.3217127025127411
+        ],
+        "level_delta_db": 3.7965968359082654
+      },
+      "files": [
+        {
+          "file": "alt-08-intro.ogg",
+          "bytes": 703894,
+          "sha256": "33c3e3dc4a2645b5dd3457801a71adf16ec4601e67e048c9fac641c1623c5ab2",
+          "decoded_frames": 2662602,
+          "peak_dbfs": -5.223
+        },
+        {
+          "file": "alt-08-loop.ogg",
+          "bytes": 889070,
+          "sha256": "5ae2e4d4413b441ec3668d010d9ae34bda85d351552c2fc0e78fa936a79464ff",
+          "decoded_frames": 3330678,
+          "peak_dbfs": -5.243
+        }
+      ]
+    }
+  ],
+  "total_bytes": 14726020,
+  "original_intro_and_loop_timeline_unchanged": true,
+  "repaired_assets": [
+    {
+      "id": "alt-02",
+      "raw_source_file": "SEVER\u3000LOOP\u30002.mp3",
+      "raw_source_sha256": "737a0136ce8d6595e691aab1c3b3584941315dc16b70c706d9980279acb29859",
+      "sample_rate": 48000,
+      "source_intro_frames": 2071427,
+      "source_loop_end_frame_exclusive": 6679145,
+      "fade_frames": 35998,
+      "native_preroll_hold_frames": 23999,
+      "source_gain_db": 0.2,
+      "intro_asset_unchanged": true,
+      "loop_duration_unchanged": true,
+      "loop_previous_sha256": "6e77fd03e14f020a2d5b95353e1562e16f711186fd16fda4448aed3bac5886d9",
+      "loop_file": {
+        "file": "alt-02-loop.ogg",
+        "bytes": 1463001,
+        "sha256": "1945bfbe97e2726af2988a4e1aaa4208b7f0b4bcaf2b57f8cb73c1286b7999f1",
+        "decoded_frames": 4607718,
+        "peak_dbfs": -4.862
+      },
+      "loop_integrated_lufs_before_and_after": [
+        -14.8,
+        -14.8
+      ],
+      "loop_true_peak_dbtp_before_and_after": [
+        -4.6,
+        -4.8
+      ],
+      "before_vs_after": {
+        "lead_in_onset_corr": [
+          0.16257994518556348,
+          0.9471104798678126
+        ],
+        "lead_in_log_spectral_rms_error": [
+          1.1140660857999356,
+          0.10451955657763712
+        ],
+        "native_transient_offsets_s": [
+          -0.604,
+          -0.454,
+          -0.179,
+          0.211,
+          0.411
+        ],
+        "old_wrap_transient_offsets_s": [
+          -0.674,
+          -0.299,
+          -0.069,
+          0.211
+        ],
+        "new_wrap_transient_offsets_s": [
+          -0.674,
+          -0.459,
+          -0.174,
+          0.211,
+          0.411
+        ],
+        "old_wrap_sample_jump": [
+          0.012515425682067871,
+          0.010908782482147217
+        ],
+        "new_wrap_sample_jump": [
+          0.018115729093551636,
+          0.002777695655822754
+        ]
+      },
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0011983513832092285,
+          0.004715323448181152
+        ],
+        "jump_per_local_diff_rms": [
+          0.07513158768415451,
+          0.3085660934448242
+        ],
+        "level_delta_100ms_db": -0.3885638902119307
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.018115729093551636,
+          0.002777695655822754
+        ],
+        "jump_per_local_diff_rms": [
+          1.1347954273223877,
+          0.17986787855625153
+        ],
+        "level_delta_100ms_db": -0.503164404687541
+      }
+    },
+    {
+      "id": "alt-05",
+      "raw_source_file": "SEVER\u3000LOOP\u30005.mp3",
+      "raw_source_sha256": "e3c7e9f35b07cbad87d91d5223b0285563225eebbc117caad5a96bd500d10b9e",
+      "sample_rate": 48000,
+      "source_intro_frames": 778755,
+      "source_loop_end_frame_exclusive": 6791669,
+      "fade_frames": 39277,
+      "native_preroll_hold_frames": 22444,
+      "source_gain_db": 1.5,
+      "intro_asset_unchanged": true,
+      "loop_duration_unchanged": true,
+      "loop_previous_sha256": "c72254629343880eb5a81061281534b75492757dbdbd52dab3adbdca8beebb9f",
+      "loop_file": {
+        "file": "alt-05-loop.ogg",
+        "bytes": 1539001,
+        "sha256": "cfeddf3b75cbff41281e30bf9edf748ce4fbc349a5299064229232fab25b074b",
+        "decoded_frames": 6012914,
+        "peak_dbfs": -3.519
+      },
+      "loop_integrated_lufs_before_and_after": [
+        -14.8,
+        -14.8
+      ],
+      "loop_true_peak_dbtp_before_and_after": [
+        -3.4,
+        -3.4
+      ],
+      "before_vs_after": {
+        "lead_in_onset_corr": [
+          0.3433335285591219,
+          0.9528919497417665
+        ],
+        "lead_in_log_spectral_rms_error": [
+          0.8226019560671094,
+          0.14896079080513727
+        ],
+        "native_transient_offsets_s": [
+          -0.714,
+          -0.479,
+          -0.239,
+          0.006,
+          0.231,
+          0.471
+        ],
+        "old_wrap_transient_offsets_s": [
+          -0.724,
+          -0.474,
+          -0.269,
+          0.006,
+          0.231,
+          0.471
+        ],
+        "new_wrap_transient_offsets_s": [
+          -0.679,
+          -0.479,
+          -0.239,
+          0.006,
+          0.231,
+          0.471
+        ],
+        "old_wrap_sample_jump": [
+          0.018015030771493912,
+          0.01368902437388897
+        ],
+        "new_wrap_sample_jump": [
+          0.03188176453113556,
+          0.0006670765578746796
+        ]
+      },
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.020125452429056168,
+          0.006170535460114479
+        ],
+        "jump_per_local_diff_rms": [
+          0.5775641202926636,
+          0.19495275616645813
+        ],
+        "level_delta_100ms_db": 0.9841977770593501
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.03188176453113556,
+          0.0006670765578746796
+        ],
+        "jump_per_local_diff_rms": [
+          0.9179007411003113,
+          0.021049289032816887
+        ],
+        "level_delta_100ms_db": 0.7931142592824838
+      }
+    },
+    {
+      "id": "alt-07",
+      "raw_source_file": "SEVER\u3000LOOP\u30007.mp3",
+      "raw_source_sha256": "ebb16f3bbef92ba3190ce1339684ba0ba511753b1a3deb22b6e7a1421348544a",
+      "sample_rate": 48000,
+      "source_intro_frames": 2315034,
+      "source_loop_end_frame_exclusive": 5662326,
+      "fade_frames": 34860,
+      "native_preroll_hold_frames": 23240,
+      "source_gain_db": 0.9,
+      "intro_asset_unchanged": true,
+      "loop_duration_unchanged": true,
+      "loop_previous_sha256": "41ce02379fec881425091f60c70a243a8597b321008c4dffa395d78682556782",
+      "loop_file": {
+        "file": "alt-07-loop.ogg",
+        "bytes": 885500,
+        "sha256": "8a66c948da60d5d5b957af5e50b834e0ea50f2f4fc83eb56d29dcb06190699b8",
+        "decoded_frames": 3347292,
+        "peak_dbfs": -3.965
+      },
+      "loop_integrated_lufs_before_and_after": [
+        -14.8,
+        -14.8
+      ],
+      "loop_true_peak_dbtp_before_and_after": [
+        -4.0,
+        -4.0
+      ],
+      "before_vs_after": {
+        "lead_in_onset_corr": [
+          0.9055124449276396,
+          0.9983697600947304
+        ],
+        "lead_in_log_spectral_rms_error": [
+          0.5545482461274222,
+          0.09999349192307742
+        ],
+        "native_transient_offsets_s": [
+          -0.629,
+          -0.364,
+          -0.144,
+          0.101,
+          0.341
+        ],
+        "old_wrap_transient_offsets_s": [
+          -0.629,
+          -0.329,
+          -0.144,
+          0.101,
+          0.341
+        ],
+        "new_wrap_transient_offsets_s": [
+          -0.629,
+          -0.364,
+          -0.144,
+          0.101,
+          0.341
+        ],
+        "old_wrap_sample_jump": [
+          0.012751691043376923,
+          0.007057845592498779
+        ],
+        "new_wrap_sample_jump": [
+          0.013013109564781189,
+          0.006276726722717285
+        ]
+      },
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0026619061827659607,
+          0.00978853553533554
+        ],
+        "jump_per_local_diff_rms": [
+          0.10475502163171768,
+          0.38759294152259827
+        ],
+        "level_delta_100ms_db": -2.730973502375316
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.013013109564781189,
+          0.006276726722717285
+        ],
+        "jump_per_local_diff_rms": [
+          0.5090938210487366,
+          0.2495754063129425
+        ],
+        "level_delta_100ms_db": -2.8066578020438397
+      }
+    },
+    {
+      "id": "normal",
+      "raw_source_file": "sever vgm mp3.mp3",
+      "raw_source_sha256": "97f0b75b88d9e40765d682beeb14fa9a795b4f2ccda5602fc7af8c1bfe7f7bac",
+      "sample_rate": 48000,
+      "source_intro_frames": 832579,
+      "source_loop_end_frame_exclusive": 6975619,
+      "fade_frames": 40992,
+      "native_preroll_hold_frames": 23424,
+      "source_gain_db": -0.0351,
+      "intro_asset_unchanged": true,
+      "loop_duration_unchanged": true,
+      "loop_previous_sha256": "ffc9a8ae5f50ce646155379a0c236a3796c0913d2660e12a9ab45358f5fc8489",
+      "loop_file": {
+        "file": "normal-loop.ogg",
+        "bytes": 2837851,
+        "sha256": "ca7818c5684cc972744327b8dd19d63ababba5c93cf8b964035dd8633de55dfb",
+        "decoded_frames": 6143040,
+        "peak_dbfs": -4.896
+      },
+      "loop_integrated_lufs_before_and_after": [
+        -14.8,
+        -14.8
+      ],
+      "loop_true_peak_dbtp_before_and_after": [
+        -4.8,
+        -4.9
+      ],
+      "before_vs_after": {
+        "lead_in_onset_corr": [
+          0.7617104915169124,
+          0.9993044355145876
+        ],
+        "lead_in_log_spectral_rms_error": [
+          1.3790833196880532,
+          0.08199234641603562
+        ],
+        "native_transient_offsets_s": [
+          -0.749,
+          -0.504,
+          -0.254,
+          -0.014,
+          0.226,
+          0.476
+        ],
+        "old_wrap_transient_offsets_s": [
+          -0.614,
+          -0.374,
+          -0.014,
+          0.226,
+          0.476
+        ],
+        "new_wrap_transient_offsets_s": [
+          -0.749,
+          -0.504,
+          -0.254,
+          -0.014,
+          0.226,
+          0.476
+        ],
+        "old_wrap_sample_jump": [
+          0.06259213387966156,
+          0.046378590166568756
+        ],
+        "new_wrap_sample_jump": [
+          0.0640714094042778,
+          0.05297224596142769
+        ]
+      },
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.07016823440790176,
+          0.050261009484529495
+        ],
+        "jump_per_local_diff_rms": [
+          2.7341904640197754,
+          1.7632601261138916
+        ],
+        "level_delta_100ms_db": 2.171304771242518
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.0640714094042778,
+          0.05297224596142769
+        ],
+        "jump_per_local_diff_rms": [
+          2.5001039505004883,
+          1.8606488704681396
+        ],
+        "level_delta_100ms_db": 2.22534921952772
+      }
+    },
+    {
+      "id": "alt-03",
+      "raw_source_file": "SEVER\u3000LOOP\u30003.mp3",
+      "raw_source_sha256": "1c1c1a9a6deb35ea60c8dcb33f2876b68ca32406d1625d1089819a05d81fa929",
+      "sample_rate": 48000,
+      "source_intro_frames": 831555,
+      "source_loop_end_frame_exclusive": 5702641,
+      "fade_frames": 29274,
+      "native_preroll_hold_frames": 23420,
+      "source_gain_db": 0.6,
+      "intro_asset_unchanged": true,
+      "loop_duration_unchanged": true,
+      "loop_previous_sha256": "56d59a8c815529ef976016d06d807e15c6f7c1e971fd8d3ff461455d395cb9c1",
+      "loop_file": {
+        "file": "alt-03-loop.ogg",
+        "bytes": 1472976,
+        "sha256": "1aff208756182c9f523b7b44b151a40bd1ef723bcfff683cd8f73b69048cbcf7",
+        "decoded_frames": 4871086,
+        "peak_dbfs": -3.012
+      },
+      "loop_integrated_lufs_before_and_after": [
+        -14.8,
+        -14.8
+      ],
+      "loop_true_peak_dbtp_before_and_after": [
+        -2.6,
+        -3.0
+      ],
+      "before_vs_after": {
+        "lead_in_onset_corr": [
+          0.95551581283669,
+          0.9994596419955692
+        ],
+        "lead_in_log_spectral_rms_error": [
+          0.6601759778553298,
+          0.07152018346633936
+        ],
+        "native_transient_offsets_s": [
+          -0.744,
+          -0.504,
+          -0.254,
+          -0.014,
+          0.231,
+          0.476
+        ],
+        "old_wrap_transient_offsets_s": [
+          -0.744,
+          -0.379,
+          -0.014,
+          0.231,
+          0.476
+        ],
+        "new_wrap_transient_offsets_s": [
+          -0.744,
+          -0.504,
+          -0.254,
+          -0.014,
+          0.231,
+          0.476
+        ],
+        "old_wrap_sample_jump": [
+          0.003582894802093506,
+          0.006313398480415344
+        ],
+        "new_wrap_sample_jump": [
+          0.0035467594861984253,
+          0.006317883729934692
+        ]
+      },
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.007948905229568481,
+          0.0011139661073684692
+        ],
+        "jump_per_local_diff_rms": [
+          0.4886571168899536,
+          0.06792832911014557
+        ],
+        "level_delta_100ms_db": 4.84764715826906
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.0035467594861984253,
+          0.006317883729934692
+        ],
+        "jump_per_local_diff_rms": [
+          0.21825119853019714,
+          0.3850814700126648
+        ],
+        "level_delta_100ms_db": 4.802851226810841
+      }
+    }
+  ]
+}

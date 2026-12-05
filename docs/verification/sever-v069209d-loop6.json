@@ -1,0 +1,228 @@
+{
+  "source_mp3": {
+    "title": "SEVER LOOP 6",
+    "sha256": "c7a62615310596b5940b6048732d217930d0cbfcdc770adc474c5a29806f6c3c",
+    "rate": 48000
+  },
+  "intro_from_frame": 0,
+  "loop_start_frame": 1930768,
+  "loop_end_frame_exclusive": 6365064,
+  "fade_frames": 4800,
+  "native_preroll_hold_frames": 91200,
+  "source_gain_dB": 0.6,
+  "assets": [
+    {
+      "source_rate": 48000,
+      "channels": 2,
+      "decoded_frames_at_48k": 1930768,
+      "sha256": "ec15c7a94b76cdb9249931c2c0c8e8dd9ad8e3db92f8a20dca7af6f904a5be75",
+      "file": "alt-06-intro.ogg",
+      "bytes": 521177,
+      "peak_dBFS": -4.41098350732439
+    },
+    {
+      "source_rate": 48000,
+      "channels": 2,
+      "decoded_frames_at_48k": 4434296,
+      "sha256": "9aa41ba4a0a5f555b3181c73814d42f4a4e3240f2f020e0b1113791d4e6c47a5",
+      "file": "alt-06-loop-v209d.ogg",
+      "bytes": 1184853,
+      "peak_dBFS": -4.716201562742546
+    }
+  ],
+  "previous_loop": {
+    "source_rate": 48000,
+    "channels": 2,
+    "decoded_frames_at_48k": 4434296,
+    "sha256": "b811d734de86be5d925e20ad6d6d30ca5a45ac5f998c43d9ecb7dc8cac9319b9",
+    "file": "alt-06-loop.ogg",
+    "bytes": 1185250,
+    "peak_dBFS": -4.716201562742546
+  },
+  "before": {
+    "first_entry": {
+      "sample_jump": [
+        0.0039140935987234116,
+        0.005389057099819183
+      ],
+      "jump_per_local_diff_rms": [
+        0.11723359766309727,
+        0.16389130801014698
+      ],
+      "jump_per_local_diff_p99_5": [
+        0.03647367850276367,
+        0.04965600181678932
+      ],
+      "level_delta_100ms_db": 2.8289685686695165,
+      "band_delta_250ms_db": [
+        0.5186463038768778,
+        -0.22598012087259178,
+        -3.3984861147013454,
+        -0.5127834461562095,
+        0.6599705051456617,
+        -1.475403603054163
+      ],
+      "flags": []
+    },
+    "repeat": {
+      "sample_jump": [
+        0.004211138933897018,
+        0.0005061738193035126
+      ],
+      "jump_per_local_diff_rms": [
+        0.1259711084814329,
+        0.015452086250560227
+      ],
+      "jump_per_local_diff_p99_5": [
+        0.03841182286792991,
+        0.004607121934064194
+      ],
+      "level_delta_100ms_db": 2.775795979171331,
+      "band_delta_250ms_db": [
+        0.47704080890243716,
+        -1.0009922272529437,
+        -3.9621429316430863,
+        -0.6151593150147505,
+        1.2693992475846532,
+        -2.0017218649402566
+      ],
+      "flags": []
+    },
+    "lead_in": {
+      "seconds": 1.5,
+      "onset_corr": 0.8893435916470194,
+      "bass_corr": 0.5549476272071988,
+      "repeat_minus_intro_level_db": 0.681453027718419,
+      "windows": {
+        "approach_1500_650ms": {
+          "onset_corr": 0.846260388536842,
+          "bass_corr": 0.6160061074879715,
+          "chroma_cosine": 0.7956651686703992
+        },
+        "last_500ms": {
+          "onset_corr": 0.9589412231187503,
+          "bass_corr": 0.7389266622854278,
+          "chroma_cosine": 0.8682255768048784
+        }
+      },
+      "flags": []
+    },
+    "intro_peak_dbfs": -4.41098350732439,
+    "loop_peak_dbfs": -4.716201562742546,
+    "loop_clipped_samples": 0
+  },
+  "after": {
+    "first_entry": {
+      "sample_jump": [
+        0.0039140935987234116,
+        0.005389057099819183
+      ],
+      "jump_per_local_diff_rms": [
+        0.11723359766309727,
+        0.16389130801014698
+      ],
+      "jump_per_local_diff_p99_5": [
+        0.03647367850276367,
+        0.04965600181678932
+      ],
+      "level_delta_100ms_db": 2.8289685686695165,
+      "band_delta_250ms_db": [
+        0.5186463038768778,
+        -0.22598012087259178,
+        -3.3984861147013454,
+        -0.5127834461562095,
+        0.6599705051456617,
+        -1.475403603054163
+      ],
+      "flags": []
+    },
+    "repeat": {
+      "sample_jump": [
+        0.0042832642793655396,
+        0.0013829618692398071
+      ],
+      "jump_per_local_diff_rms": [
+        0.1284312792460468,
+        0.0421392494492462
+      ],
+      "jump_per_local_diff_p99_5": [
+        0.03921617849326625,
+        0.012612650933683935
+      ],
+      "level_delta_100ms_db": 2.899106363240545,
+      "band_delta_250ms_db": [
+        0.5414004153774705,
+        -0.15029466529033186,
+        -3.3170208976935385,
+        -0.47376718307470966,
+        0.95297459043055,
+        -1.3368119423696947
+      ],
+      "flags": []
+    },
+    "lead_in": {
+      "seconds": 1.5,
+      "onset_corr": 0.9901551489894307,
+      "bass_corr": 0.9957623360018574,
+      "repeat_minus_intro_level_db": 0.012431806115078103,
+      "windows": {
+        "approach_1500_650ms": {
+          "onset_corr": 0.9860808106943258,
+          "bass_corr": 0.9959104201915709,
+          "chroma_cosine": 0.9992648703486753
+        },
+        "last_500ms": {
+          "onset_corr": 0.994720799254736,
+          "bass_corr": 0.9945522549927565,
+          "chroma_cosine": 0.9993686119569332
+        }
+      },
+      "flags": []
+    },
+    "intro_peak_dbfs": -4.41098350732439,
+    "loop_peak_dbfs": -4.716201562742546,
+    "loop_clipped_samples": 0
+  },
+  "mix_window": {
+    "fade_entrance": {
+      "sample_jump": [
+        0.03847697377204895,
+        0.04166296124458313
+      ],
+      "jump_per_local_diff_rms": [
+        1.2874573370011992,
+        1.4575982337539115
+      ],
+      "jump_per_local_diff_p99_5": [
+        0.4156771617069006,
+        0.4796111312095954
+      ],
+      "level_delta_100ms_db": 0.6560157416451027,
+      "band_delta_250ms_db": [
+        -2.9814669084505425,
+        0.2708690507748912,
+        -4.050143929283603,
+        2.576595071379362,
+        0.10768707053478899,
+        0.4195577892605596
+      ],
+      "flags": []
+    },
+    "max_dip_below_both_sources_db": 0.18439280104373879,
+    "flags": []
+  },
+  "unmodified_bulk_corr": 1.0,
+  "loop_integrated_LUFS": -14.8,
+  "loop_true_peak_dBTP": -4.6,
+  "runtime_verification": {
+    "start": 1930768,
+    "end": 6365064,
+    "frames": 4434296,
+    "channels": 2,
+    "starts": 1,
+    "matchedFramesPerSidePerChannel": 1024,
+    "maxSampleError": 0,
+    "scope": "actual RunMusic class with FFmpeg-decoded real Ogg PCM and modeled AudioContext"
+  },
+  "scope": "First entry is unchanged. Render exact source anchors and gain, crossfade last 2s to repeat the native lead-in; no game transport change."
+}

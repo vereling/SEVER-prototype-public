@@ -1,0 +1,202 @@
+{
+  "date": "2026-10-24",
+  "base": "97366fc8a55ac998f877f03424b9750265328e22",
+  "target": "0.69.116c",
+  "browser": "Headless Microsoft Edge, fresh profiles",
+  "viewport": [
+    1280,
+    800
+  ],
+  "titleSeconds": 30,
+  "consumeSeconds": 18,
+  "baselineTitle": {
+    "slowProgramCalls": [
+      {
+        "key": "getProgramInfoLog",
+        "ms": 1405.3999999761581,
+        "at": 19234.600000023842,
+        "screen": "title",
+        "phase": "reveal"
+      },
+      {
+        "key": "getProgramInfoLog",
+        "ms": 227.80000001192093,
+        "at": 19477.600000023842,
+        "screen": "title",
+        "phase": "reveal"
+      }
+    ],
+    "newPrograms": [
+      {
+        "id": 53,
+        "ms": 17.19999998807907
+      },
+      {
+        "id": 54,
+        "ms": 17.19999998807907
+      },
+      {
+        "id": 55,
+        "ms": 1663.5
+      },
+      {
+        "id": 56,
+        "ms": 1663.5
+      },
+      {
+        "id": 57,
+        "ms": 1663.5
+      }
+    ],
+    "allocatedPanners": 424,
+    "ear": {
+      "x": 0,
+      "y": 1.6,
+      "z": 0
+    },
+    "camera": [
+      -1.6977008597231715,
+      9.4,
+      -14.416381924425256
+    ],
+    "audioState": "running"
+  },
+  "repairTitle": {
+    "slowProgramCalls": [],
+    "newPrograms": [],
+    "allocatedPanners": 15,
+    "ear": {
+      "x": -8.447226603836183,
+      "y": 9.4,
+      "z": -11.805025146243537
+    },
+    "camera": [
+      -8.447226603836183,
+      9.4,
+      -11.805025146243537
+    ],
+    "audioState": "running"
+  },
+  "baselineChecks": {
+    "audioBudget": {
+      "pannersAllocatedDespiteMutedAndVoiceCap": 100,
+      "voices": 19,
+      "live": 136
+    },
+    "errors": []
+  },
+  "repairChecks": {
+    "audioBudget": {
+      "pannersAllocatedDespiteMutedAndVoiceCap": 0,
+      "voices": 0,
+      "live": 15
+    },
+    "errors": []
+  },
+  "repairConsume": {
+    "phase": "consumeClose",
+    "enemies": 5,
+    "health": 600,
+    "geometry": {
+      "geometries": 133,
+      "textures": 41
+    },
+    "pool": 15,
+    "activeSlots": 4,
+    "slowProgramCalls": [
+      {
+        "key": "getProgramInfoLog",
+        "ms": 16.69999998807907,
+        "at": 39085.30000001192,
+        "screen": "playing",
+        "phase": "consumeOpen"
+      }
+    ]
+  },
+  "production": {
+    "metrics": {
+      "frames": {
+        "samples": 3868,
+        "max": 48.5,
+        "p99": 12.100000000002183,
+        "median": 6.099999999998545
+      },
+      "draw": {
+        "samples": 3869,
+        "max": 13.099999964237213,
+        "p99": 8.199999988079071,
+        "median": 5.199999988079071
+      },
+      "newPrograms": [],
+      "slow": []
+    },
+    "screen": "title",
+    "bossTime": 24.170700000048186,
+    "canvas": [
+      1280,
+      800
+    ],
+    "programs": 62,
+    "lights": 142,
+    "errors": []
+  },
+  "visual": [
+    {
+      "label": "hidden",
+      "diff": {
+        "channels": 4096000,
+        "changed": 1424,
+        "max": 232,
+        "mean": 0.0210732421875
+      },
+      "lightsEqual": true,
+      "cameraEqual": true,
+      "bodyEqual": true,
+      "fovEqual": true
+    },
+    {
+      "label": "risen",
+      "diff": {
+        "channels": 4096000,
+        "changed": 12,
+        "max": 1,
+        "mean": 0.0000029296875
+      },
+      "lightsEqual": true,
+      "cameraEqual": true,
+      "bodyEqual": true,
+      "fovEqual": true
+    },
+    {
+      "label": "consume",
+      "diff": {
+        "channels": 4096000,
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "lightsEqual": true,
+      "cameraEqual": true,
+      "bodyEqual": true,
+      "fovEqual": true
+    }
+  ],
+  "testCounts": {
+    "scripts": {
+      "passed": 457,
+      "failed": 0
+    },
+    "typescript": {
+      "passed": 343,
+      "failed": 1
+    },
+    "skipped": 0
+  },
+  "remainingFinding": "R116-01: inherited reveal body/deck intersection; full verify is not green",
+  "limitations": [
+    "Development profiles overlapped other verification work; do not infer steady-state FPS gain.",
+    "Production timing is a single-machine observation, not GPU duration.",
+    "Production shader preparation is shifted to loading, not removed.",
+    "No owner acceptance or independent review of the implementation."
+  ]
+}
