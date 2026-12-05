@@ -1,0 +1,160 @@
+{
+  "source": {
+    "filename": "Wings of the Farseer.mp3",
+    "sha256": "8c964191d6666f992869143674b61e0257c094751fba9ebb4cefc523ff3cc8d4",
+    "decoded": {
+      "samples_per_channel": 6912648,
+      "duration_seconds": 144.0135,
+      "sample_peak": 0.9854729175567627,
+      "estimated_true_peak_4x": 0.9872335195541382,
+      "samples_at_or_above_full_scale": 0,
+      "rms": 0.14097649780996596
+    },
+    "library_file_id": "libfile_874e6d8f9a588191b55b3a10b7960693"
+  },
+  "method": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "intro_seconds": 25.0,
+    "loop_start_seconds": 25.0,
+    "loop_end_seconds": 97.0,
+    "loop_duration_seconds": 72.0,
+    "loop_start_sample": 1200000,
+    "loop_end_sample_exclusive": 4656000,
+    "tempo_bpm": 80,
+    "beat_seconds": 0.75,
+    "loop_beats": 96,
+    "loop_bars_if_4_4": 24,
+    "crossfade_seconds": 1.5,
+    "crossfade_samples": 72000,
+    "crossfade_destination_source_seconds": [
+      95.5,
+      97.0
+    ],
+    "crossfade_incoming_source_seconds": [
+      23.5,
+      25.0
+    ],
+    "crossfade_curve": "complementary raised cosine, unity sum",
+    "linear_gain": 0.9240326246764866,
+    "gain_db": -0.6862538988263784,
+    "encoding": "Ogg Vorbis quality 6; decoded and verified at 48000Hz",
+    "recommended_playback": "One Web Audio AudioBufferSourceNode using sever-title-music.ogg; loop=true; loopStart=25; loopEnd=97; start(0). Starts at 0 once, then repeats 25..97 sample-accurately. Avoid HTMLMediaElement ended-event restart for gapless loop.",
+    "shipped_playback": "RunMusic joins sever-title-intro.ogg and sever-title-loop.ogg after decoding, then starts one source at0 with loopStart25 and loopEnd97. Normal-mode music stays unchanged."
+  },
+  "analysis": {
+    "novelty_autocorrelation_period_seconds": 0.75,
+    "long_form_period_seconds": 72.0,
+    "crossfade_region_mean_chroma_cosine_similarity": 0.9604,
+    "candidate_23_55_mean_chroma_cosine_similarity": 0.8835,
+    "selection": "Compare FFT-derived chroma around 72-second-separated passages, refine source start to 25s. Crossfade phase-aligned two-beat material immediately preceding 25s into final two beats preceding 97s. Excludes original fade-out from ~128s.",
+    "auditory_review": "Not performed; analysis and verification are numerical. Seam preview supplied for human listening."
+  },
+  "pre_encode": {
+    "samples_per_channel": 4656000,
+    "duration_seconds": 97.0,
+    "sample_peak": 0.8899999856948853,
+    "estimated_true_peak_4x": 0.9073464870452881,
+    "samples_at_or_above_full_scale": 0,
+    "rms": 0.1320483280501921,
+    "boundary": {
+      "from_sample": 4655999,
+      "to_sample": 1200000,
+      "max_channel_sample_step": 0.0027418266981840134,
+      "channel_sample_steps": [
+        0.0023335199803113937,
+        0.0027418266981840134
+      ],
+      "local_first_difference_rms": 0.004975348523056883,
+      "local_first_difference_p99": 0.012211435474455357,
+      "jump_to_local_difference_rms_ratio": 0.5510823130607605
+    }
+  },
+  "assets": {
+    "sever-title-music.ogg": {
+      "sha256": "9dfd8da191940199e810e83b09699c16d9f0ff1ce635dc374cc826da5c8d0256",
+      "bytes": 1792793,
+      "decoded": {
+        "samples_per_channel": 4656000,
+        "duration_seconds": 97.0,
+        "sample_peak": 0.880601167678833,
+        "estimated_true_peak_4x": 0.8974460363388062,
+        "samples_at_or_above_full_scale": 0,
+        "rms": 0.1321634285793625,
+        "boundary": {
+          "from_sample": 4655999,
+          "to_sample": 1200000,
+          "max_channel_sample_step": 0.004867793992161751,
+          "channel_sample_steps": [
+            0.004867793992161751,
+            0.003946270793676376
+          ],
+          "local_first_difference_rms": 0.005004210603911085,
+          "local_first_difference_p99": 0.012315708212554455,
+          "jump_to_local_difference_rms_ratio": 0.9727396965026855
+        }
+      }
+    },
+    "sever-title-loop.ogg": {
+      "sha256": "4770e137b9b3e18af5779d26483ef96862cc1da0e804ee3d7c100522130e3548",
+      "bytes": 1352745,
+      "decoded": {
+        "samples_per_channel": 3456000,
+        "duration_seconds": 72.0,
+        "sample_peak": 0.880601167678833,
+        "estimated_true_peak_4x": 0.8974460363388062,
+        "samples_at_or_above_full_scale": 0,
+        "rms": 0.14282928492937766,
+        "boundary": {
+          "from_sample": 3455999,
+          "to_sample": 0,
+          "max_channel_sample_step": 0.004558769054710865,
+          "channel_sample_steps": [
+            0.004558769054710865,
+            0.004052363336086273
+          ],
+          "local_first_difference_rms": 0.005002614460931024,
+          "local_first_difference_p99": 0.012364152818918228,
+          "jump_to_local_difference_rms_ratio": 0.9112772941589355
+        }
+      }
+    },
+    "sever-title-intro.ogg": {
+      "sha256": "90fb8d7443b0b2221d436e826df1139b45ec983fe55b9a684eccd384c6f51e46",
+      "bytes": 444357,
+      "decoded": {
+        "samples_per_channel": 1200000,
+        "duration_seconds": 25.0,
+        "sample_peak": 0.6784766912460327,
+        "estimated_true_peak_4x": 0.6789085865020752,
+        "samples_at_or_above_full_scale": 0,
+        "rms": 0.09497373729261221
+      }
+    }
+  },
+  "separate_intro_to_loop_decoded_join": {
+    "samples_per_channel": 4800,
+    "duration_seconds": 0.1,
+    "sample_peak": 0.22531475126743317,
+    "estimated_true_peak_4x": 0.22545817494392395,
+    "samples_at_or_above_full_scale": 0,
+    "rms": 0.06737209602995768,
+    "boundary": {
+      "from_sample": 2399,
+      "to_sample": 2400,
+      "max_channel_sample_step": 0.0023940447717905045,
+      "channel_sample_steps": [
+        0.0023940447717905045,
+        0.0017656870186328888
+      ],
+      "local_first_difference_rms": 0.0050054187964935,
+      "local_first_difference_p99": 0.012329097837209702,
+      "jump_to_local_difference_rms_ratio": 0.4782906174659729
+    }
+  },
+  "seam_preview": {
+    "file": "sever-title-seam-preview.ogg",
+    "repeat_occurs_at_seconds": 6,
+    "sha256": "81a2a976efdf03bbdfe6136ee8be7a4b3e7ca466b30783cf6010e5f9a5b55a0f"
+  }
+}
