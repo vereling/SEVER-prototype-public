@@ -1,0 +1,405 @@
+{
+  "hammer": [
+    {
+      "repress": false,
+      "launch": {
+        "kind": "heavy",
+        "windup": 2.0166666666666697
+      },
+      "events": [
+        "hammer"
+      ],
+      "kind": "heavy",
+      "piston": false,
+      "t": 0.3333333333333333
+    },
+    {
+      "repress": true,
+      "launch": {
+        "kind": "heavy",
+        "windup": 2.0166666666666697
+      },
+      "events": [
+        "hammer"
+      ],
+      "kind": "wind",
+      "piston": false,
+      "t": 0.31666666666666665
+    }
+  ],
+  "shield": [
+    {
+      "kind": "delta",
+      "distance": 1.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "head",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": true
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "delta",
+      "distance": 2.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "head",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": true
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "delta",
+      "distance": 3.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "head",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": true
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "epsilon",
+      "distance": 1.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "rightArm",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": false
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "epsilon",
+      "distance": 2.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "rightArm",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": false
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "epsilon",
+      "distance": 3.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "rightArm",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": false
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "beta",
+      "distance": 1.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "head",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": false
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "beta",
+      "distance": 2.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "head",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": false
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    },
+    {
+      "kind": "beta",
+      "distance": 3.5,
+      "hits": [
+        {
+          "frame": 26,
+          "id": "head",
+          "dmg": 612,
+          "shove": 0.6699999999999995,
+          "knock": 0,
+          "armor": false
+        }
+      ],
+      "targetAlive": true,
+      "combo": 1,
+      "frames": 78
+    }
+  ],
+  "releasedLaser": {
+    "queuedAtRelease": true,
+    "liveBolts": 1,
+    "kind": "beam"
+  },
+  "frozenPoseUnchanged": true,
+  "hitstopLights": {
+    "beforeStop": 3,
+    "duringStop": 3,
+    "afterStop": 3
+  },
+  "allLightsOff": {
+    "bankLights": 0
+  },
+  "gamepad": [
+    {
+      "fps": 30,
+      "oneSecondYawRadians": 1.4071200000000001
+    },
+    {
+      "fps": 60,
+      "oneSecondYawRadians": 1.4071200000000001
+    },
+    {
+      "fps": 144,
+      "oneSecondYawRadians": 1.4071200000000008
+    }
+  ],
+  "boltBoundaries": [
+    {
+      "hz": 30,
+      "offset": 0.001,
+      "hits": 1
+    },
+    {
+      "hz": 30,
+      "offset": 0.01,
+      "hits": 1
+    },
+    {
+      "hz": 30,
+      "offset": 0.03,
+      "hits": 1
+    },
+    {
+      "hz": 60,
+      "offset": 0.001,
+      "hits": 1
+    },
+    {
+      "hz": 60,
+      "offset": 0.01,
+      "hits": 1
+    },
+    {
+      "hz": 60,
+      "offset": 0.03,
+      "hits": 1
+    },
+    {
+      "hz": 120,
+      "offset": 0.001,
+      "hits": 1
+    },
+    {
+      "hz": 120,
+      "offset": 0.01,
+      "hits": 1
+    },
+    {
+      "hz": 120,
+      "offset": 0.03,
+      "hits": 1
+    },
+    {
+      "hz": 144,
+      "offset": 0.001,
+      "hits": 1
+    },
+    {
+      "hz": 144,
+      "offset": 0.01,
+      "hits": 1
+    },
+    {
+      "hz": 144,
+      "offset": 0.03,
+      "hits": 1
+    }
+  ],
+  "look": [
+    {
+      "mode": "pad",
+      "hz": 15,
+      "yaw": -1.410846179948427,
+      "pitch": 0.10521398981068027
+    },
+    {
+      "mode": "pad",
+      "hz": 30,
+      "yaw": -1.4108461799484278,
+      "pitch": 0.10521398981068027
+    },
+    {
+      "mode": "pad",
+      "hz": 60,
+      "yaw": -1.4108461799484262,
+      "pitch": 0.10521398981068027
+    },
+    {
+      "mode": "pad",
+      "hz": 144,
+      "yaw": -1.4108461799484224,
+      "pitch": 0.10521398981067989
+    },
+    {
+      "mode": "touch",
+      "hz": 15,
+      "yaw": -1.1512800000000003,
+      "pitch": 0.07908800000000002
+    },
+    {
+      "mode": "touch",
+      "hz": 30,
+      "yaw": -1.1512799999999996,
+      "pitch": 0.07908800000000005
+    },
+    {
+      "mode": "touch",
+      "hz": 60,
+      "yaw": -1.1512799999999994,
+      "pitch": 0.07908799999999998
+    },
+    {
+      "mode": "touch",
+      "hz": 144,
+      "yaw": -1.1512799999999972,
+      "pitch": 0.07908800000000005
+    },
+    {
+      "mode": "mouse",
+      "hz": 15,
+      "yaw": -0.042640000000000004,
+      "pitch": -0.11065999999999998
+    },
+    {
+      "mode": "mouse",
+      "hz": 30,
+      "yaw": -0.042639999999999983,
+      "pitch": -0.11065999999999998
+    },
+    {
+      "mode": "mouse",
+      "hz": 60,
+      "yaw": -0.04263999999999994,
+      "pitch": -0.1106600000000004
+    },
+    {
+      "mode": "mouse",
+      "hz": 144,
+      "yaw": -0.04263999999999993,
+      "pitch": -0.1106599999999999
+    }
+  ],
+  "pausedLights": {
+    "before": 18,
+    "off": [],
+    "restored": 18,
+    "poolCount": 64,
+    "poolUnchanged": true,
+    "clockUnchanged": true,
+    "emissiveUnchanged": true,
+    "bossFloor": 1
+  },
+  "errors": [],
+  "lampMenu": {
+    "off": [],
+    "restored": true
+  },
+  "shieldAim": {
+    "shields": [
+      {
+        "side": "right",
+        "relativeYRange": 0.008866850614521304
+      },
+      {
+        "side": "left",
+        "relativeYRange": 0.009830269361572164
+      }
+    ],
+    "busters": [
+      {
+        "side": "left",
+        "projected": [
+          1.9926144082084398e-16,
+          0.17000000000000004,
+          0.9858509139585925
+        ],
+        "originError": 0,
+        "directionError": 2.498001805406602e-16,
+        "parallelError": 2.220446049250313e-16,
+        "damage": 25,
+        "steps": 6
+      },
+      {
+        "side": "right",
+        "projected": [
+          2.631554974132988e-16,
+          0.17,
+          0.9858429070053895
+        ],
+        "originError": 0,
+        "directionError": 2.5438405243138006e-16,
+        "parallelError": 2.8441001681421824e-16,
+        "damage": 25,
+        "steps": 6
+      }
+    ],
+    "errors": []
+  }
+}
