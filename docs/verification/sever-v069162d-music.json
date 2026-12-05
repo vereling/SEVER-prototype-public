@@ -1,0 +1,470 @@
+{
+  "version": "162d",
+  "format": "Ogg Opus stereo, 48000 Hz",
+  "original_run_track_unchanged": true,
+  "reference_loop_LUFS_I": -14.8,
+  "method": "Stereo recurrence/onset/beat search, sample-precise wrap with a complementary raised-cosine overlap into the native phase immediately before loop start. Constant gain matches original loop integrated loudness. No time stretch or pitch shift.",
+  "validation": "FFmpeg stereo/length/peak and seam check, Chromium Web Audio exact decode and native wrap at 48 kHz; no human listening asserted.",
+  "tracks": [
+    {
+      "id": "alt-00",
+      "source": "SEVER\u3000LOOP\u30000.mp3",
+      "source_sha256": "1aae5f5b9841c9701f15e5be7e85b2217100784361904e44e1a3c5c5a59e549a",
+      "source_intro_frames": 2643388,
+      "source_loop_end_frame_exclusive": 5684820,
+      "fade_frames": 46058,
+      "estimated_BPM": 125.061,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.4,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.3,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.006171569228172302,
+          0.027366511523723602
+        ],
+        "jump_per_local_diff_rms": [
+          0.20413045585155487,
+          0.935522198677063
+        ],
+        "level_delta_db": -1.4678235683774497
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.016723453998565674,
+          0.007712814956903458
+        ],
+        "jump_per_local_diff_rms": [
+          0.5538311004638672,
+          0.2641322612762451
+        ],
+        "level_delta_db": -1.4437255005959015
+      },
+      "files": [
+        {
+          "file": "alt-00-intro.ogg",
+          "bytes": 708939,
+          "sha256": "6077f020788996846e0a507f943d6be09a9b4de471d17132da63c8a4d28e4f62",
+          "decoded_frames": 2643388,
+          "peak_dbfs": -5.078
+        },
+        {
+          "file": "alt-00-loop.ogg",
+          "bytes": 844875,
+          "sha256": "d8653e2ac4117635d19fd6bc95d88316410e4667b960a4938e7f1bbc849fdf9d",
+          "decoded_frames": 3041432,
+          "peak_dbfs": -4.289
+        }
+      ]
+    },
+    {
+      "id": "alt-01",
+      "source": "SEVER\u3000LOOP\u30001.mp3",
+      "source_sha256": "cb0852df8dcbad2251d8c219589bab3ef4368ef720d6f6d2f4db955c49782780",
+      "source_intro_frames": 2401208,
+      "source_loop_end_frame_exclusive": 6284224,
+      "fade_frames": 23546,
+      "estimated_BPM": 122.314,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.8,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.7,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.01004336029291153,
+          0.00534028559923172
+        ],
+        "jump_per_local_diff_rms": [
+          0.24172385036945343,
+          0.12788505852222443
+        ],
+        "level_delta_db": -1.5271881860348093
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.014397867023944855,
+          0.011396072804927826
+        ],
+        "jump_per_local_diff_rms": [
+          0.34809157252311707,
+          0.2748648524284363
+        ],
+        "level_delta_db": -1.4735082668433406
+      },
+      "files": [
+        {
+          "file": "alt-01-intro.ogg",
+          "bytes": 690032,
+          "sha256": "1c341e2d52d39a66c8b981ed21c06b8663fd3dace8496c25887f7d3110b649f8",
+          "decoded_frames": 2401208,
+          "peak_dbfs": -4.026
+        },
+        {
+          "file": "alt-01-loop.ogg",
+          "bytes": 1081258,
+          "sha256": "a009afd91d734c152d3a47b703181615f2a8ee45ba78ade8a620e5920c721000",
+          "decoded_frames": 3883016,
+          "peak_dbfs": -4.749
+        }
+      ]
+    },
+    {
+      "id": "alt-02",
+      "source": "SEVER\u3000LOOP\u30002.mp3",
+      "source_sha256": "737a0136ce8d6595e691aab1c3b3584941315dc16b70c706d9980279acb29859",
+      "source_intro_frames": 2071427,
+      "source_loop_end_frame_exclusive": 6679145,
+      "fade_frames": 11999,
+      "estimated_BPM": 120.007,
+      "opus_nominal_kbps": 112,
+      "level_gain_db": 0.2,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.6,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0011983513832092285,
+          0.004715323448181152
+        ],
+        "jump_per_local_diff_rms": [
+          0.07576490193605423,
+          0.30737876892089844
+        ],
+        "level_delta_db": -0.3885638902119307
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.012515425682067871,
+          0.010908782482147217
+        ],
+        "jump_per_local_diff_rms": [
+          0.8109701871871948,
+          0.7276608347892761
+        ],
+        "level_delta_db": -0.48836930939821743
+      },
+      "files": [
+        {
+          "file": "alt-02-intro.ogg",
+          "bytes": 665498,
+          "sha256": "4c4c3000130a327ecb31cdaec939805ba55014c98222087cca2895c7299d1f08",
+          "decoded_frames": 2071427,
+          "peak_dbfs": -3.931
+        },
+        {
+          "file": "alt-02-loop.ogg",
+          "bytes": 1464603,
+          "sha256": "6e77fd03e14f020a2d5b95353e1562e16f711186fd16fda4448aed3bac5886d9",
+          "decoded_frames": 4607718,
+          "peak_dbfs": -4.571
+        }
+      ]
+    },
+    {
+      "id": "alt-03",
+      "source": "SEVER\u3000LOOP\u30003.mp3",
+      "source_sha256": "1c1c1a9a6deb35ea60c8dcb33f2876b68ca32406d1625d1089819a05d81fa929",
+      "source_intro_frames": 831555,
+      "source_loop_end_frame_exclusive": 5702641,
+      "fade_frames": 23420,
+      "estimated_BPM": 122.974,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.6,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -2.6,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.007948905229568481,
+          0.0011139661073684692
+        ],
+        "jump_per_local_diff_rms": [
+          0.5050569772720337,
+          0.07025416195392609
+        ],
+        "level_delta_db": 4.8476471582690595
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.003582894802093506,
+          0.006313398480415344
+        ],
+        "jump_per_local_diff_rms": [
+          0.22811566293239594,
+          0.3976624608039856
+        ],
+        "level_delta_db": 4.86227672376849
+      },
+      "files": [
+        {
+          "file": "alt-03-intro.ogg",
+          "bytes": 235470,
+          "sha256": "ecbe0cdb3646410dc36c0606ba688eb890a9907a0256714857b1e26df6dbb0b4",
+          "decoded_frames": 831555,
+          "peak_dbfs": -3.662
+        },
+        {
+          "file": "alt-03-loop.ogg",
+          "bytes": 1474162,
+          "sha256": "56d59a8c815529ef976016d06d807e15c6f7c1e971fd8d3ff461455d395cb9c1",
+          "decoded_frames": 4871086,
+          "peak_dbfs": -2.607
+        }
+      ]
+    },
+    {
+      "id": "alt-04",
+      "source": "SEVER\u3000LOOP\u30004.mp3",
+      "source_sha256": "14d9941dab39742d5172f593ae638e89bdd0bb69389e62d208bad70370dda7c9",
+      "source_intro_frames": 1107611,
+      "source_loop_end_frame_exclusive": 4036257,
+      "fade_frames": 22789,
+      "estimated_BPM": 126.379,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 1.3,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -3.6,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.004361579194664955,
+          0.017334111034870148
+        ],
+        "jump_per_local_diff_rms": [
+          0.14607840776443481,
+          0.5692033171653748
+        ],
+        "level_delta_db": -0.7846467173440261
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.00013696029782295227,
+          0.0023988932371139526
+        ],
+        "jump_per_local_diff_rms": [
+          0.00459436746314168,
+          0.07886280864477158
+        ],
+        "level_delta_db": -0.7709000968508538
+      },
+      "files": [
+        {
+          "file": "alt-04-intro.ogg",
+          "bytes": 282535,
+          "sha256": "c0a0d06ff5cbe7214aa717fdbb9dba57b33f10da63b94205f96070757922560d",
+          "decoded_frames": 1107611,
+          "peak_dbfs": -3.994
+        },
+        {
+          "file": "alt-04-loop.ogg",
+          "bytes": 758393,
+          "sha256": "21bb267b0f359c9a1ce3f1af2609bf913b07277636babfd3aaccb6dad35d7261",
+          "decoded_frames": 2928646,
+          "peak_dbfs": -3.621
+        }
+      ]
+    },
+    {
+      "id": "alt-05",
+      "source": "SEVER\u3000LOOP\u30005.mp3",
+      "source_sha256": "e3c7e9f35b07cbad87d91d5223b0285563225eebbc117caad5a96bd500d10b9e",
+      "source_intro_frames": 778755,
+      "source_loop_end_frame_exclusive": 6791669,
+      "fade_frames": 22444,
+      "estimated_BPM": 128.32,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 1.5,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -3.4,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.020125452429056168,
+          0.006170535460114479
+        ],
+        "jump_per_local_diff_rms": [
+          0.5773711800575256,
+          0.1954249143600464
+        ],
+        "level_delta_db": 0.9841977770593501
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.018015030771493912,
+          0.01368902437388897
+        ],
+        "jump_per_local_diff_rms": [
+          0.5166956782341003,
+          0.43370321393013
+        ],
+        "level_delta_db": 0.9195523126932825
+      },
+      "files": [
+        {
+          "file": "alt-05-intro.ogg",
+          "bytes": 202078,
+          "sha256": "d6f4941dc4c79895696e85bc8648727d622198fad8ec08e3390c216b454ad98e",
+          "decoded_frames": 778755,
+          "peak_dbfs": -3.846
+        },
+        {
+          "file": "alt-05-loop.ogg",
+          "bytes": 1539015,
+          "sha256": "c72254629343880eb5a81061281534b75492757dbdbd52dab3adbdca8beebb9f",
+          "decoded_frames": 6012914,
+          "peak_dbfs": -3.519
+        }
+      ]
+    },
+    {
+      "id": "alt-06",
+      "source": "SEVER\u3000LOOP\u30006.mp3",
+      "source_sha256": "c7a62615310596b5940b6048732d217930d0cbfcdc770adc474c5a29806f6c3c",
+      "source_intro_frames": 1930768,
+      "source_loop_end_frame_exclusive": 6365064,
+      "fade_frames": 23096,
+      "estimated_BPM": 124.695,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.6,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.6,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0039140935987234116,
+          0.005389057099819183
+        ],
+        "jump_per_local_diff_rms": [
+          0.15137173235416412,
+          0.21384112536907196
+        ],
+        "level_delta_db": 2.828968494227766
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.004211138933897018,
+          0.0005061738193035126
+        ],
+        "jump_per_local_diff_rms": [
+          0.16247043013572693,
+          0.020057452842593193
+        ],
+        "level_delta_db": 2.7757959300285764
+      },
+      "files": [
+        {
+          "file": "alt-06-intro.ogg",
+          "bytes": 521177,
+          "sha256": "ec15c7a94b76cdb9249931c2c0c8e8dd9ad8e3db92f8a20dca7af6f904a5be75",
+          "decoded_frames": 1930768,
+          "peak_dbfs": -4.411
+        },
+        {
+          "file": "alt-06-loop.ogg",
+          "bytes": 1185250,
+          "sha256": "b811d734de86be5d925e20ad6d6d30ca5a45ac5f998c43d9ecb7dc8cac9319b9",
+          "decoded_frames": 4434296,
+          "peak_dbfs": -4.716
+        }
+      ]
+    },
+    {
+      "id": "alt-07",
+      "source": "SEVER\u3000LOOP\u30007.mp3",
+      "source_sha256": "ebb16f3bbef92ba3190ce1339684ba0ba511753b1a3deb22b6e7a1421348544a",
+      "source_intro_frames": 2315034,
+      "source_loop_end_frame_exclusive": 5662326,
+      "fade_frames": 46479,
+      "estimated_BPM": 123.926,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.9,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -4.0,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.0026619061827659607,
+          0.00978853553533554
+        ],
+        "jump_per_local_diff_rms": [
+          0.10750652104616165,
+          0.3974900543689728
+        ],
+        "level_delta_db": -2.730973502375316
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.012751691043376923,
+          0.007057845592498779
+        ],
+        "jump_per_local_diff_rms": [
+          0.5118830800056458,
+          0.28691768646240234
+        ],
+        "level_delta_db": -3.0113120173175596
+      },
+      "files": [
+        {
+          "file": "alt-07-intro.ogg",
+          "bytes": 597073,
+          "sha256": "c706f6e0163ddc206f635a920d8bba81b9e1e9c32c9ae96c45992a7c94ed29cc",
+          "decoded_frames": 2315034,
+          "peak_dbfs": -4.584
+        },
+        {
+          "file": "alt-07-loop.ogg",
+          "bytes": 885532,
+          "sha256": "41ce02379fec881425091f60c70a243a8597b321008c4dffa395d78682556782",
+          "decoded_frames": 3347292,
+          "peak_dbfs": -3.965
+        }
+      ]
+    },
+    {
+      "id": "alt-08",
+      "source": "SEVER\u3000LOOP\u30008.mp3",
+      "source_sha256": "9095ef52b725b05e1e6906cca53f9d7e27246d62810ea17f5d8ece52d637d27d",
+      "source_intro_frames": 2662602,
+      "source_loop_end_frame_exclusive": 5993280,
+      "fade_frames": 11812,
+      "estimated_BPM": 121.912,
+      "opus_nominal_kbps": 96,
+      "level_gain_db": 0.9,
+      "loop_integrated_LUFS": -14.8,
+      "loop_true_peak_dBTP": -5.2,
+      "decoded_intro_to_loop": {
+        "sample_jump": [
+          0.010722503066062927,
+          0.00495561957359314
+        ],
+        "jump_per_local_diff_rms": [
+          0.2674320340156555,
+          0.1169261783361435
+        ],
+        "level_delta_db": 3.2979297336007
+      },
+      "decoded_loop_to_loop": {
+        "sample_jump": [
+          0.004205435514450073,
+          0.013489678502082825
+        ],
+        "jump_per_local_diff_rms": [
+          0.10525364428758621,
+          0.3217127025127411
+        ],
+        "level_delta_db": 3.7965968359082654
+      },
+      "files": [
+        {
+          "file": "alt-08-intro.ogg",
+          "bytes": 703894,
+          "sha256": "33c3e3dc4a2645b5dd3457801a71adf16ec4601e67e048c9fac641c1623c5ab2",
+          "decoded_frames": 2662602,
+          "peak_dbfs": -5.223
+        },
+        {
+          "file": "alt-08-loop.ogg",
+          "bytes": 889070,
+          "sha256": "5ae2e4d4413b441ec3668d010d9ae34bda85d351552c2fc0e78fa936a79464ff",
+          "decoded_frames": 3330678,
+          "peak_dbfs": -5.243
+        }
+      ]
+    }
+  ],
+  "total_bytes": 14728854
+}

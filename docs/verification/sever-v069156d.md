@@ -1,0 +1,5 @@
+# SEVER v0.69.156d
+
+This follow-up adds a direct Bluetooth input path on the existing user-authorized WebHID connection. Standard Gamepad remains available independently; when both carry input, the game avoids summing the same controller. Controller-mapped title menus, binding and gameplay share the same source. The Bluetooth adapter recognizes both compact and full reports, discards malformed reports, expires stalled input and clears on disconnect or loss of focus. A failed trigger write does not disable buttons or sticks. No other gameplay was changed.
+
+For physical QA: open the temporary public SEVER link directly in desktop Chrome or Edge, go to Inputs → Connect DualSense over Bluetooth using the mouse, choose Wireless Controller, and move a stick. The status should say Direct Bluetooth input detected. Test the menu with the D-pad and Cross, then movement and equipped Hammer trigger resistance in Sandbox. The status distinguishes observed input from trigger write availability; it is not proof of tactile resistance.
